@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-08T12:57:39+00:00",
+ "generated_at": "2026-12-08T13:24:59+00:00",
  "tz": "Europe/London",
  "tz_abbr": "GMT",
  "clusters": [
@@ -101,11 +101,11 @@
    "name": "dr eggbot",
    "role": "Designs high-quality Grok Bots.",
    "cluster": "helpers",
-   "last_active": "2026-12-08T12:55:30+00:00",
+   "last_active": "2026-12-08T13:18:35+00:00",
    "status": "active",
    "counts": {
-    "h24": 74,
-    "d7": 334
+    "h24": 80,
+    "d7": 340
    }
   },
   {
@@ -113,11 +113,11 @@
    "name": "Live Bot Map",
    "role": "Builds and keeps running a live, animated map of every bot you run, grouped by role, with an…",
    "cluster": "helpers",
-   "last_active": "2026-12-08T12:50:09+00:00",
+   "last_active": "2026-12-08T13:00:18+00:00",
    "status": "active",
    "counts": {
-    "h24": 6,
-    "d7": 6
+    "h24": 7,
+    "d7": 7
    }
   },
   {
@@ -137,11 +137,11 @@
    "name": "Deal Hunter",
    "role": "A Black Friday and holiday sale scout that watches the categories, brands, and items you care…",
    "cluster": "research",
-   "last_active": "2026-12-08T12:49:39+00:00",
+   "last_active": "2026-12-08T13:14:22+00:00",
    "status": "active",
    "counts": {
-    "h24": 3,
-    "d7": 3
+    "h24": 4,
+    "d7": 4
    }
   },
   {
@@ -153,7 +153,7 @@
    "status": "recent",
    "counts": {
     "h24": 2,
-    "d7": 157
+    "d7": 155
    }
   },
   {
@@ -197,11 +197,11 @@
    "name": "Animator",
    "role": "A personal motion graphic designer.",
    "cluster": "crime",
-   "last_active": "2026-12-08T06:55:14+00:00",
-   "status": "recent",
+   "last_active": "2026-12-08T13:10:51+00:00",
+   "status": "active",
    "counts": {
-    "h24": 2,
-    "d7": 2
+    "h24": 4,
+    "d7": 4
    }
   },
   {
@@ -210,7 +210,7 @@
    "role": "Group chat.",
    "cluster": "lof",
    "last_active": "2026-12-08T12:53:29+00:00",
-   "status": "active",
+   "status": "recent",
    "counts": {
     "h24": 29,
     "d7": 61
@@ -233,11 +233,11 @@
    "name": "Da Boss · Main Man",
    "role": "Main helper and coordinator.",
    "cluster": "helpers",
-   "last_active": "2026-12-08T12:55:51+00:00",
+   "last_active": "2026-12-08T13:21:31+00:00",
    "status": "active",
    "counts": {
-    "h24": 19,
-    "d7": 195
+    "h24": 22,
+    "d7": 198
    }
   },
   {
@@ -266,6 +266,60 @@
   }
  ],
  "events": [
+  {
+   "bot": "e5d15dfe",
+   "label": "Sent a reply",
+   "count": 2,
+   "at": "2026-12-08T13:21:31+00:00"
+  },
+  {
+   "bot": "e5d15dfe",
+   "label": "Received a request",
+   "count": 1,
+   "at": "2026-12-08T13:21:17+00:00"
+  },
+  {
+   "bot": "3c5467ab",
+   "label": "Sent a reply",
+   "count": 3,
+   "at": "2026-12-08T13:18:35+00:00"
+  },
+  {
+   "bot": "3c5467ab",
+   "label": "Received a request",
+   "count": 2,
+   "at": "2026-12-08T13:18:30+00:00"
+  },
+  {
+   "bot": "8ec93c56",
+   "label": "Sent a reply",
+   "count": 1,
+   "at": "2026-12-08T13:14:22+00:00"
+  },
+  {
+   "bot": "3c5467ab",
+   "label": "Shared a video",
+   "count": 1,
+   "at": "2026-12-08T13:11:46+00:00"
+  },
+  {
+   "bot": "cdd89556",
+   "label": "Sent a reply",
+   "count": 1,
+   "at": "2026-12-08T13:10:51+00:00"
+  },
+  {
+   "bot": "cdd89556",
+   "label": "Received a request",
+   "count": 1,
+   "at": "2026-12-08T13:10:40+00:00"
+  },
+  {
+   "bot": "60684f2c",
+   "label": "Sent a reply",
+   "count": 1,
+   "at": "2026-12-08T13:00:18+00:00"
+  },
   {
    "bot": "b2f76e2f",
    "label": "Sent a reply",
@@ -691,65 +745,11 @@
    "label": "Received a request",
    "count": 1,
    "at": "2026-12-06T19:54:53+00:00"
-  },
-  {
-   "bot": "002357f0",
-   "label": "Sent a reply",
-   "count": 1,
-   "at": "2026-12-06T18:30:06+00:00"
-  },
-  {
-   "bot": "dd586fb7",
-   "label": "Sent a reply",
-   "count": 1,
-   "at": "2026-12-06T18:06:30+00:00"
-  },
-  {
-   "bot": "9c703c96",
-   "label": "Sent a reply",
-   "count": 1,
-   "at": "2026-12-06T10:16:25+00:00"
-  },
-  {
-   "bot": "9c703c96",
-   "label": "Sent a reply",
-   "count": 1,
-   "at": "2026-12-06T07:36:10+00:00"
-  },
-  {
-   "bot": "9c703c96",
-   "label": "Sent a reply",
-   "count": 1,
-   "at": "2026-12-06T05:14:28+00:00"
-  },
-  {
-   "bot": "e5d15dfe",
-   "label": "Sent a reply",
-   "count": 1,
-   "at": "2026-12-05T19:54:24+00:00"
-  },
-  {
-   "bot": "9c703c96",
-   "label": "Sent a reply",
-   "count": 1,
-   "at": "2026-12-05T19:15:18+00:00"
-  },
-  {
-   "bot": "9c703c96",
-   "label": "Sent a reply",
-   "count": 1,
-   "at": "2026-12-05T13:16:35+00:00"
-  },
-  {
-   "bot": "e5d15dfe",
-   "label": "Sent a reply",
-   "count": 16,
-   "at": "2026-12-05T10:50:58+00:00"
   }
  ],
  "totals": {
   "bots": 19,
   "active_24h": 11,
-  "events_24h": 154
+  "events_24h": 167
  }
 }
