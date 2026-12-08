@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-08T12:55:24+00:00",
+ "generated_at": "2026-12-08T12:57:39+00:00",
  "tz": "Europe/London",
  "tz_abbr": "GMT",
  "clusters": [
@@ -101,11 +101,11 @@
    "name": "dr eggbot",
    "role": "Designs high-quality Grok Bots.",
    "cluster": "helpers",
-   "last_active": "2026-12-08T12:53:14+00:00",
+   "last_active": "2026-12-08T12:55:30+00:00",
    "status": "active",
    "counts": {
-    "h24": 72,
-    "d7": 332
+    "h24": 74,
+    "d7": 334
    }
   },
   {
@@ -185,11 +185,11 @@
    "name": "Site Audit",
    "role": "SEO + content + speed + a11y + CRO + schema audit.",
    "cluster": "research",
-   "last_active": "2026-12-08T12:53:47+00:00",
+   "last_active": "2026-12-08T12:56:53+00:00",
    "status": "active",
    "counts": {
-    "h24": 7,
-    "d7": 7
+    "h24": 9,
+    "d7": 9
    }
   },
   {
@@ -233,11 +233,11 @@
    "name": "Da Boss · Main Man",
    "role": "Main helper and coordinator.",
    "cluster": "helpers",
-   "last_active": "2026-12-08T12:54:29+00:00",
+   "last_active": "2026-12-08T12:55:51+00:00",
    "status": "active",
    "counts": {
-    "h24": 17,
-    "d7": 193
+    "h24": 19,
+    "d7": 195
    }
   },
   {
@@ -267,22 +267,40 @@
  ],
  "events": [
   {
+   "bot": "b2f76e2f",
+   "label": "Sent a reply",
+   "count": 4,
+   "at": "2026-12-08T12:56:53+00:00"
+  },
+  {
+   "bot": "b2f76e2f",
+   "label": "Received a request",
+   "count": 2,
+   "at": "2026-12-08T12:56:47+00:00"
+  },
+  {
    "bot": "e5d15dfe",
    "label": "Sent a reply",
-   "count": 1,
-   "at": "2026-12-08T12:54:29+00:00"
+   "count": 2,
+   "at": "2026-12-08T12:55:51+00:00"
   },
   {
    "bot": "e5d15dfe",
    "label": "Received a request",
-   "count": 1,
-   "at": "2026-12-08T12:54:18+00:00"
+   "count": 2,
+   "at": "2026-12-08T12:55:45+00:00"
   },
   {
-   "bot": "b2f76e2f",
+   "bot": "3c5467ab",
    "label": "Sent a reply",
-   "count": 3,
-   "at": "2026-12-08T12:53:47+00:00"
+   "count": 4,
+   "at": "2026-12-08T12:55:30+00:00"
+  },
+  {
+   "bot": "3c5467ab",
+   "label": "Shared a video",
+   "count": 1,
+   "at": "2026-12-08T12:55:27+00:00"
   },
   {
    "bot": "b2f76e2f",
@@ -295,12 +313,6 @@
    "label": "Sent a reply",
    "count": 3,
    "at": "2026-12-08T12:53:29+00:00"
-  },
-  {
-   "bot": "3c5467ab",
-   "label": "Sent a reply",
-   "count": 3,
-   "at": "2026-12-08T12:53:14+00:00"
   },
   {
    "bot": "3c5467ab",
@@ -319,12 +331,6 @@
    "label": "Sent a reply",
    "count": 2,
    "at": "2026-12-08T12:49:39+00:00"
-  },
-  {
-   "bot": "b2f76e2f",
-   "label": "Received a request",
-   "count": 1,
-   "at": "2026-12-08T12:48:12+00:00"
   },
   {
    "bot": "af7a50aa",
@@ -739,17 +745,11 @@
    "label": "Sent a reply",
    "count": 16,
    "at": "2026-12-05T10:50:58+00:00"
-  },
-  {
-   "bot": "e5d15dfe",
-   "label": "Received a request",
-   "count": 9,
-   "at": "2026-12-05T10:49:22+00:00"
   }
  ],
  "totals": {
   "bots": 19,
   "active_24h": 11,
-  "events_24h": 148
+  "events_24h": 154
  }
 }
