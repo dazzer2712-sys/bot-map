@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-08T15:17:44+00:00",
+ "generated_at": "2026-12-08T18:18:14+00:00",
  "tz": "Europe/London",
  "tz_abbr": "GMT",
  "clusters": [
@@ -104,7 +104,7 @@
    "last_active": "2026-12-08T13:24:26+00:00",
    "status": "recent",
    "counts": {
-    "h24": 82,
+    "h24": 29,
     "d7": 342
    }
   },
@@ -149,11 +149,11 @@
    "name": "Homer",
    "role": "Home Assistant caretaker for your home.",
    "cluster": "home",
-   "last_active": "2026-12-08T14:43:41+00:00",
+   "last_active": "2026-12-08T16:13:28+00:00",
    "status": "recent",
    "counts": {
-    "h24": 8,
-    "d7": 132
+    "h24": 10,
+    "d7": 133
    }
   },
   {
@@ -176,7 +176,7 @@
    "last_active": "2026-12-08T08:26:00+00:00",
    "status": "recent",
    "counts": {
-    "h24": 6,
+    "h24": 3,
     "d7": 21
    }
   },
@@ -197,11 +197,11 @@
    "name": "Animator",
    "role": "A personal motion graphic designer.",
    "cluster": "crime",
-   "last_active": "2026-12-08T15:04:01+00:00",
+   "last_active": "2026-12-08T17:53:22+00:00",
    "status": "active",
    "counts": {
-    "h24": 18,
-    "d7": 18
+    "h24": 23,
+    "d7": 23
    }
   },
   {
@@ -212,7 +212,7 @@
    "last_active": "2026-12-08T14:40:27+00:00",
    "status": "recent",
    "counts": {
-    "h24": 43,
+    "h24": 19,
     "d7": 75
    }
   },
@@ -233,11 +233,11 @@
    "name": "Da Boss · Main Man",
    "role": "Main helper and coordinator.",
    "cluster": "helpers",
-   "last_active": "2026-12-08T14:43:52+00:00",
-   "status": "recent",
+   "last_active": "2026-12-08T17:49:12+00:00",
+   "status": "active",
    "counts": {
-    "h24": 36,
-    "d7": 164
+    "h24": 43,
+    "d7": 171
    }
   },
   {
@@ -266,6 +266,48 @@
   }
  ],
  "events": [
+  {
+   "bot": "cdd89556",
+   "label": "Sent a reply",
+   "count": 2,
+   "at": "2026-12-08T17:53:22+00:00"
+  },
+  {
+   "bot": "cdd89556",
+   "label": "Shared a video",
+   "count": 1,
+   "at": "2026-12-08T17:53:21+00:00"
+  },
+  {
+   "bot": "e5d15dfe",
+   "label": "Sent a reply",
+   "count": 5,
+   "at": "2026-12-08T17:49:12+00:00"
+  },
+  {
+   "bot": "e5d15dfe",
+   "label": "Received a request",
+   "count": 2,
+   "at": "2026-12-08T17:48:49+00:00"
+  },
+  {
+   "bot": "cdd89556",
+   "label": "Received a request",
+   "count": 1,
+   "at": "2026-12-08T17:30:36+00:00"
+  },
+  {
+   "bot": "cdd89556",
+   "label": "Shared an image",
+   "count": 1,
+   "at": "2026-12-08T17:30:36+00:00"
+  },
+  {
+   "bot": "9c703c96",
+   "label": "Sent a reply",
+   "count": 2,
+   "at": "2026-12-08T16:13:28+00:00"
+  },
   {
    "bot": "cdd89556",
    "label": "Sent a reply",
@@ -703,53 +745,11 @@
    "label": "Sent a reply",
    "count": 1,
    "at": "2026-12-07T18:08:36+00:00"
-  },
-  {
-   "bot": "3c5467ab",
-   "label": "Sent a reply",
-   "count": 2,
-   "at": "2026-12-07T17:54:02+00:00"
-  },
-  {
-   "bot": "3c5467ab",
-   "label": "Shared a video",
-   "count": 2,
-   "at": "2026-12-07T17:54:02+00:00"
-  },
-  {
-   "bot": "3c5467ab",
-   "label": "Received a request",
-   "count": 1,
-   "at": "2026-12-07T17:53:49+00:00"
-  },
-  {
-   "bot": "dcdc37da",
-   "label": "Sent a reply",
-   "count": 7,
-   "at": "2026-12-07T17:25:48+00:00"
-  },
-  {
-   "bot": "af7a50aa",
-   "label": "Sent a reply",
-   "count": 1,
-   "at": "2026-12-07T17:25:46+00:00"
-  },
-  {
-   "bot": "af7a50aa",
-   "label": "Shared a video",
-   "count": 1,
-   "at": "2026-12-07T17:25:45+00:00"
-  },
-  {
-   "bot": "dcdc37da",
-   "label": "Received a request",
-   "count": 3,
-   "at": "2026-12-07T17:22:38+00:00"
   }
  ],
  "totals": {
   "bots": 19,
   "active_24h": 11,
-  "events_24h": 220
+  "events_24h": 154
  }
 }
