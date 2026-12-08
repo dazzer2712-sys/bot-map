@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow"><title>Bot Map · Constellation</title>
+<link rel="stylesheet" href="style.css"><script src="config.js"></script><script src="common.js"></script></head>
+<body>
+<header><h1>Bot Map</h1><nav><a href="index.html">Map</a><a href="list.html">Cards</a><a class="on" href="constellation.html">Constellation</a></nav>
+<input id="search" type="search" placeholder="Search bots…" aria-label="Search bots"><span class="spacer"></span><span id="updated"></span><span id="clock"></span></header>
+<canvas id="stage"></canvas><div id="tip"></div><div id="err" class="err"></div>
+<div id="ticker"><div class="track"></div></div>
+<script>
+(function(){
+const {when, ago, el, clock, poll, ticker} = BotMap;
+const cv=document.getElementById('stage'), ctx=cv.getContext('2d'), tip=document.getElementById('tip');
+let W,H, stars=[], col={}, q='', hover=null;
+const BG=Array.from({length:220},()=>[Math.random(),Math.random(),Math.random()*1.2+.2,Math.random()*6]);
+function resize(){const D=devicePixelRatio||1;W=innerWidth;H=innerHeight;cv.width=W*D;cv.height=H*D;cv.style.width=W+'px';cv.style.height=H+'px';ctx.setTransform(D,0,0,D,0,0);}
+addEventListener('resize',resize); resize();
+function hash(s){let h=2166136261;for(const c of s){h^=c.charCodeAt(0);h=Math.imul(h,16777619);}return (h>>>0)/4294967296;}
+function build(f){ col=Object.fromEntries(f.clusters.map(c=>[c.id,c])); const n=f.clusters.length;
+  stars=f.bots.map(b=>{ const ci=f.clusters.findIndex(c=>c.id===b.cluster); const a=ci/n*2*Math.PI+hash(b.id)*1.1-.55; const r=.18+hash(b.id+'r')*.24; return {b,a,r,tw:hash(b.id+'t')*6}; });
+  ticker(f,Object.fromEntries(f.bots.map(b=>[b.id,b]))); }
+function frame(t){ ctx.fillStyle='#070b18'; ctx.fillRect(0,0,W,H); const cx=W/2, cy=(H-40)/2+20, S=Math.min(W,H-100);
+  BG.forEach(([x,y,s,p])=>{ctx.fillStyle='rgba(255,255,255,'+(.25+.25*Math.sin(t/900+p))+')';ctx.fillRect(x*W,y*H,s,s);});
+  const rot=t/120000; stars.forEach(s=>{ s.x=cx+Math.cos(s.a+rot)*s.r*S*1.25; s.y=cy+Math.sin(s.a+rot)*s.r*S; });
+  // constellation lines within a cluster
+  const groups={}; stars.forEach(s=>(groups[s.b.cluster]=groups[s.b.cluster]||[]).push(s));
+  Object.entries(groups).forEach(([cid,arr])=>{ arr.sort((a,b)=>a.a-b.a); ctx.strokeStyle=col[cid].color+'66'; ctx.beginPath(); arr.forEach((s,i)=>i?ctx.lineTo(s.x,s.y):ctx.moveTo(s.x,s.y)); ctx.stroke();
+    const mx=arr.reduce((a,s)=>a+s.x,0)/arr.length, my=arr.reduce((a,s)=>a+s.y,0)/arr.length; ctx.fillStyle=col[cid].color; ctx.font='600 12px system-ui'; ctx.textAlign='center'; ctx.fillText(col[cid].name, mx, my-28); });
+  stars.forEach(s=>{ const b=s.b, m=!q||b.name.toLowerCase().includes(q)||b.role.toLowerCase().includes(q); ctx.globalAlpha=m?1:.15;
+    const base=b.status==='active'?7:b.status==='recent'?5:b.status==='idle'?3.5:2.5, tw=1+.25*Math.sin(t/(b.status==='active'?250:700)+s.tw), r=base*tw;
+    const g=ctx.createRadialGradient(s.x,s.y,0,s.x,s.y,r*4); g.addColorStop(0,col[b.cluster].color+'cc'); g.addColorStop(1,col[b.cluster].color+'00'); ctx.fillStyle=g; ctx.beginPath(); ctx.arc(s.x,s.y,r*4,0,7); ctx.fill();
+    ctx.fillStyle='#fff'; ctx.beginPath(); ctx.arc(s.x,s.y,r*.6,0,7); ctx.fill();
+    if(hover===s||(q&&m)){ ctx.fillStyle='#dfe5ff'; ctx.font='11px system-ui'; ctx.fillText(b.name,s.x,s.y+r*2+12); } ctx.globalAlpha=1; });
+  requestAnimationFrame(frame); }
+cv.addEventListener('mousemove',e=>{ hover=null; let best=22; stars.forEach(s=>{const d=Math.hypot(s.x-e.clientX,s.y-e.clientY); if(d<best){best=d;hover=s;}});
+  if(!hover){tip.style.display='none';return;} const b=hover.b; tip.replaceChildren(el('div','n',b.name),el('div','r',b.role),el('div',null,col[b.cluster].name),el('div',null,'Last active: '+when(b.last_active)+' ('+ago(b.last_active)+')'),el('div',null,'Today: '+b.counts.h24+' · This week: '+b.counts.d7));
+  tip.style.display='block'; tip.style.left=Math.min(e.clientX+14,W-290)+'px'; tip.style.top=Math.min(e.clientY+14,H-140)+'px'; });
+document.getElementById('search').addEventListener('input',e=>q=e.target.value.trim().toLowerCase());
+clock(); poll(build); requestAnimationFrame(frame);
+})();
+</script></body></html>

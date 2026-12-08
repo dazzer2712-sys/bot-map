@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow"><title>Bot Map · Cards</title>
+<link rel="stylesheet" href="style.css"><script src="config.js"></script><script src="common.js"></script></head>
+<body>
+<header><h1>Bot Map</h1><nav><a href="index.html">Map</a><a class="on" href="list.html">Cards</a><a href="constellation.html">Constellation</a></nav>
+<input id="search" type="search" placeholder="Search bots…" aria-label="Search bots"><span class="spacer"></span><span id="updated"></span><span id="clock"></span></header>
+<div id="err" class="err"></div>
+<main class="list" id="list"></main>
+<div id="ticker"><div class="track"></div></div>
+<script>
+(function(){
+const {when, ago, el, clock, poll, ticker} = BotMap; let feed=null, q='';
+const LBL={active:'Active now',recent:'Active today',idle:'This week',quiet:'Quiet'};
+function render(){ if(!feed) return; const root=document.getElementById('list'); root.replaceChildren();
+  for(const c of feed.clusters){ const bots=feed.bots.filter(b=>b.cluster===c.id&&(!q||b.name.toLowerCase().includes(q)||b.role.toLowerCase().includes(q)));
+    if(!bots.length) continue; const g=el('section','group'); const h=el('h2'); const i=el('i'); i.style.background=c.color; h.append(i, c.name+' ('+bots.length+')'); g.appendChild(h);
+    const cards=el('div','cards');
+    bots.sort((a,b)=>(b.last_active||'').localeCompare(a.last_active||'')).forEach(b=>{ const d=el('div','card'); d.style.setProperty('--c',c.color);
+      const m=el('div','m'); const s=el('span'); s.append(el('span','dot st-'+b.status), LBL[b.status]); m.append(s, el('span',null,ago(b.last_active)));
+      const m2=el('div','m'); m2.append(el('span',null,'Today '+b.counts.h24+' · Week '+b.counts.d7), el('span',null,b.last_active?when(b.last_active):''));
+      d.append(el('div','n',b.name), el('div','r',b.role), m, m2); cards.appendChild(d); });
+    g.appendChild(cards); root.appendChild(g); }
+  if(!root.children.length) root.appendChild(el('p',null,'No bots match that search.')); }
+document.getElementById('search').addEventListener('input',e=>{q=e.target.value.trim().toLowerCase();render();});
+clock(); poll(f=>{feed=f;render();ticker(f,Object.fromEntries(f.bots.map(b=>[b.id,b])));});
+})();
+</script></body></html>
