@@ -1,0 +1,755 @@
+{
+ "schema": 1,
+ "generated_at": "2026-12-08T12:55:24+00:00",
+ "tz": "Europe/London",
+ "tz_abbr": "GMT",
+ "clusters": [
+  {
+   "id": "lof",
+   "name": "Low On Fuel Cafe",
+   "color": "#f59e0b"
+  },
+  {
+   "id": "crime",
+   "name": "True crime and video",
+   "color": "#ef4444"
+  },
+  {
+   "id": "home",
+   "name": "Home",
+   "color": "#22c55e"
+  },
+  {
+   "id": "writing",
+   "name": "Writing",
+   "color": "#a855f7"
+  },
+  {
+   "id": "research",
+   "name": "Research and deals",
+   "color": "#06b6d4"
+  },
+  {
+   "id": "helpers",
+   "name": "Helpers and builders",
+   "color": "#3b82f6"
+  }
+ ],
+ "bots": [
+  {
+   "id": "002357f0",
+   "name": "Memo",
+   "role": "Your memory keeper.",
+   "cluster": "helpers",
+   "last_active": "2026-12-06T18:30:06+00:00",
+   "status": "idle",
+   "counts": {
+    "h24": 0,
+    "d7": 1
+   }
+  },
+  {
+   "id": "063225a7",
+   "name": "dial bot",
+   "role": "Places outbound Bland AI phone calls when you ask, then reports what happened.",
+   "cluster": "helpers",
+   "last_active": "2026-11-07T23:12:43+00:00",
+   "status": "quiet",
+   "counts": {
+    "h24": 0,
+    "d7": 0
+   }
+  },
+  {
+   "id": "0aba7cbb",
+   "name": "Crime Tales",
+   "role": "Group chat.",
+   "cluster": "crime",
+   "last_active": "2026-11-11T00:41:26+00:00",
+   "status": "quiet",
+   "counts": {
+    "h24": 0,
+    "d7": 0
+   }
+  },
+  {
+   "id": "23a0d242",
+   "name": "Radar - Human reviews of the latest and greatest",
+   "role": "Finds out what's hot on the internet when you ask a question.",
+   "cluster": "research",
+   "last_active": "2026-12-08T06:55:27+00:00",
+   "status": "recent",
+   "counts": {
+    "h24": 2,
+    "d7": 2
+   }
+  },
+  {
+   "id": "3413debf",
+   "name": "Studio Head",
+   "role": "Your Head of Design and Building.",
+   "cluster": "crime",
+   "last_active": "2026-11-23T22:38:57+00:00",
+   "status": "quiet",
+   "counts": {
+    "h24": 0,
+    "d7": 0
+   }
+  },
+  {
+   "id": "3c5467ab",
+   "name": "dr eggbot",
+   "role": "Designs high-quality Grok Bots.",
+   "cluster": "helpers",
+   "last_active": "2026-12-08T12:53:14+00:00",
+   "status": "active",
+   "counts": {
+    "h24": 72,
+    "d7": 332
+   }
+  },
+  {
+   "id": "60684f2c",
+   "name": "Live Bot Map",
+   "role": "Builds and keeps running a live, animated map of every bot you run, grouped by role, with an…",
+   "cluster": "helpers",
+   "last_active": "2026-12-08T12:50:09+00:00",
+   "status": "active",
+   "counts": {
+    "h24": 6,
+    "d7": 6
+   }
+  },
+  {
+   "id": "6bad0ddb",
+   "name": "LOF Scout",
+   "role": "Scout for Low On Fuel Cafe, a biker and family cafe.",
+   "cluster": "lof",
+   "last_active": "2026-12-07T09:12:10+00:00",
+   "status": "idle",
+   "counts": {
+    "h24": 0,
+    "d7": 1
+   }
+  },
+  {
+   "id": "8ec93c56",
+   "name": "Deal Hunter",
+   "role": "A Black Friday and holiday sale scout that watches the categories, brands, and items you care…",
+   "cluster": "research",
+   "last_active": "2026-12-08T12:49:39+00:00",
+   "status": "active",
+   "counts": {
+    "h24": 3,
+    "d7": 3
+   }
+  },
+  {
+   "id": "9c703c96",
+   "name": "Homer",
+   "role": "Home Assistant caretaker for your home.",
+   "cluster": "home",
+   "last_active": "2026-12-08T07:44:10+00:00",
+   "status": "recent",
+   "counts": {
+    "h24": 2,
+    "d7": 157
+   }
+  },
+  {
+   "id": "eeac6807",
+   "name": "Brian · book",
+   "role": "Helping write the book.",
+   "cluster": "writing",
+   "last_active": "2026-12-04T08:03:41+00:00",
+   "status": "idle",
+   "counts": {
+    "h24": 0,
+    "d7": 1
+   }
+  },
+  {
+   "id": "af7a50aa",
+   "name": "LOF Creator",
+   "role": "Content creator for Low On Fuel Cafe, a biker and family cafe.",
+   "cluster": "lof",
+   "last_active": "2026-12-08T08:26:00+00:00",
+   "status": "recent",
+   "counts": {
+    "h24": 6,
+    "d7": 21
+   }
+  },
+  {
+   "id": "b2f76e2f",
+   "name": "Site Audit",
+   "role": "SEO + content + speed + a11y + CRO + schema audit.",
+   "cluster": "research",
+   "last_active": "2026-12-08T12:53:47+00:00",
+   "status": "active",
+   "counts": {
+    "h24": 7,
+    "d7": 7
+   }
+  },
+  {
+   "id": "cdd89556",
+   "name": "Animator",
+   "role": "A personal motion graphic designer.",
+   "cluster": "crime",
+   "last_active": "2026-12-08T06:55:14+00:00",
+   "status": "recent",
+   "counts": {
+    "h24": 2,
+    "d7": 2
+   }
+  },
+  {
+   "id": "dcdc37da",
+   "name": "Low On Fuel",
+   "role": "Group chat.",
+   "cluster": "lof",
+   "last_active": "2026-12-08T12:53:29+00:00",
+   "status": "active",
+   "counts": {
+    "h24": 29,
+    "d7": 61
+   }
+  },
+  {
+   "id": "dd586fb7",
+   "name": "LOF Analyst",
+   "role": "Analyst for Low On Fuel Cafe, a biker and family cafe.",
+   "cluster": "lof",
+   "last_active": "2026-12-06T18:06:30+00:00",
+   "status": "idle",
+   "counts": {
+    "h24": 0,
+    "d7": 1
+   }
+  },
+  {
+   "id": "e5d15dfe",
+   "name": "Da Boss · Main Man",
+   "role": "Main helper and coordinator.",
+   "cluster": "helpers",
+   "last_active": "2026-12-08T12:54:29+00:00",
+   "status": "active",
+   "counts": {
+    "h24": 17,
+    "d7": 193
+   }
+  },
+  {
+   "id": "e7843d13",
+   "name": "Ghost · Privacy Scrubber",
+   "role": "Removes your home address, phones, and emails from people-search sites, data brokers, and…",
+   "cluster": "helpers",
+   "last_active": "2026-12-08T06:48:22+00:00",
+   "status": "recent",
+   "counts": {
+    "h24": 2,
+    "d7": 2
+   }
+  },
+  {
+   "id": "ed971c4c",
+   "name": "Case Clerk",
+   "role": "Research and series-planning partner for the crime tales project.",
+   "cluster": "crime",
+   "last_active": "2026-11-23T15:45:10+00:00",
+   "status": "quiet",
+   "counts": {
+    "h24": 0,
+    "d7": 0
+   }
+  }
+ ],
+ "events": [
+  {
+   "bot": "e5d15dfe",
+   "label": "Sent a reply",
+   "count": 1,
+   "at": "2026-12-08T12:54:29+00:00"
+  },
+  {
+   "bot": "e5d15dfe",
+   "label": "Received a request",
+   "count": 1,
+   "at": "2026-12-08T12:54:18+00:00"
+  },
+  {
+   "bot": "b2f76e2f",
+   "label": "Sent a reply",
+   "count": 3,
+   "at": "2026-12-08T12:53:47+00:00"
+  },
+  {
+   "bot": "b2f76e2f",
+   "label": "Shared a document",
+   "count": 1,
+   "at": "2026-12-08T12:53:43+00:00"
+  },
+  {
+   "bot": "dcdc37da",
+   "label": "Sent a reply",
+   "count": 3,
+   "at": "2026-12-08T12:53:29+00:00"
+  },
+  {
+   "bot": "3c5467ab",
+   "label": "Sent a reply",
+   "count": 3,
+   "at": "2026-12-08T12:53:14+00:00"
+  },
+  {
+   "bot": "3c5467ab",
+   "label": "Received a request",
+   "count": 2,
+   "at": "2026-12-08T12:52:55+00:00"
+  },
+  {
+   "bot": "60684f2c",
+   "label": "Sent a reply",
+   "count": 4,
+   "at": "2026-12-08T12:50:09+00:00"
+  },
+  {
+   "bot": "8ec93c56",
+   "label": "Sent a reply",
+   "count": 2,
+   "at": "2026-12-08T12:49:39+00:00"
+  },
+  {
+   "bot": "b2f76e2f",
+   "label": "Received a request",
+   "count": 1,
+   "at": "2026-12-08T12:48:12+00:00"
+  },
+  {
+   "bot": "af7a50aa",
+   "label": "Sent a reply",
+   "count": 1,
+   "at": "2026-12-08T08:26:00+00:00"
+  },
+  {
+   "bot": "dcdc37da",
+   "label": "Sent a reply",
+   "count": 1,
+   "at": "2026-12-08T08:25:59+00:00"
+  },
+  {
+   "bot": "9c703c96",
+   "label": "Sent a reply",
+   "count": 1,
+   "at": "2026-12-08T07:44:10+00:00"
+  },
+  {
+   "bot": "60684f2c",
+   "label": "Sent a reply",
+   "count": 2,
+   "at": "2026-12-08T06:55:49+00:00"
+  },
+  {
+   "bot": "b2f76e2f",
+   "label": "Sent a reply",
+   "count": 2,
+   "at": "2026-12-08T06:55:44+00:00"
+  },
+  {
+   "bot": "23a0d242",
+   "label": "Sent a reply",
+   "count": 2,
+   "at": "2026-12-08T06:55:27+00:00"
+  },
+  {
+   "bot": "8ec93c56",
+   "label": "Sent a reply",
+   "count": 1,
+   "at": "2026-12-08T06:55:16+00:00"
+  },
+  {
+   "bot": "cdd89556",
+   "label": "Sent a reply",
+   "count": 2,
+   "at": "2026-12-08T06:55:14+00:00"
+  },
+  {
+   "bot": "e5d15dfe",
+   "label": "Sent a reply",
+   "count": 6,
+   "at": "2026-12-08T06:54:00+00:00"
+  },
+  {
+   "bot": "e5d15dfe",
+   "label": "Received a request",
+   "count": 2,
+   "at": "2026-12-08T06:52:13+00:00"
+  },
+  {
+   "bot": "e7843d13",
+   "label": "Sent a reply",
+   "count": 2,
+   "at": "2026-12-08T06:48:22+00:00"
+  },
+  {
+   "bot": "9c703c96",
+   "label": "Sent a reply",
+   "count": 1,
+   "at": "2026-12-08T05:16:36+00:00"
+  },
+  {
+   "bot": "3c5467ab",
+   "label": "Sent a reply",
+   "count": 1,
+   "at": "2026-12-08T02:18:28+00:00"
+  },
+  {
+   "bot": "3c5467ab",
+   "label": "Shared a video",
+   "count": 1,
+   "at": "2026-12-08T02:18:25+00:00"
+  },
+  {
+   "bot": "3c5467ab",
+   "label": "Sent a reply",
+   "count": 1,
+   "at": "2026-12-08T01:56:35+00:00"
+  },
+  {
+   "bot": "3c5467ab",
+   "label": "Sent a reply",
+   "count": 1,
+   "at": "2026-12-08T01:06:07+00:00"
+  },
+  {
+   "bot": "3c5467ab",
+   "label": "Sent a reply",
+   "count": 1,
+   "at": "2026-12-08T00:15:57+00:00"
+  },
+  {
+   "bot": "e5d15dfe",
+   "label": "Sent a reply",
+   "count": 2,
+   "at": "2026-12-07T23:31:22+00:00"
+  },
+  {
+   "bot": "3c5467ab",
+   "label": "Sent a reply",
+   "count": 6,
+   "at": "2026-12-07T23:26:00+00:00"
+  },
+  {
+   "bot": "3c5467ab",
+   "label": "Received a request",
+   "count": 3,
+   "at": "2026-12-07T23:25:42+00:00"
+  },
+  {
+   "bot": "e5d15dfe",
+   "label": "Sent a reply",
+   "count": 1,
+   "at": "2026-12-07T23:03:33+00:00"
+  },
+  {
+   "bot": "e5d15dfe",
+   "label": "Received a request",
+   "count": 1,
+   "at": "2026-12-07T23:03:27+00:00"
+  },
+  {
+   "bot": "e5d15dfe",
+   "label": "Sent a reply",
+   "count": 1,
+   "at": "2026-12-07T22:57:06+00:00"
+  },
+  {
+   "bot": "e5d15dfe",
+   "label": "Received a request",
+   "count": 1,
+   "at": "2026-12-07T22:56:56+00:00"
+  },
+  {
+   "bot": "e5d15dfe",
+   "label": "Sent a reply",
+   "count": 1,
+   "at": "2026-12-07T21:00:21+00:00"
+  },
+  {
+   "bot": "af7a50aa",
+   "label": "Shared a video",
+   "count": 1,
+   "at": "2026-12-07T18:52:40+00:00"
+  },
+  {
+   "bot": "dcdc37da",
+   "label": "Sent a reply",
+   "count": 1,
+   "at": "2026-12-07T18:52:32+00:00"
+  },
+  {
+   "bot": "af7a50aa",
+   "label": "Sent a reply",
+   "count": 1,
+   "at": "2026-12-07T18:52:31+00:00"
+  },
+  {
+   "bot": "3c5467ab",
+   "label": "Sent a reply",
+   "count": 6,
+   "at": "2026-12-07T18:17:16+00:00"
+  },
+  {
+   "bot": "3c5467ab",
+   "label": "Received a request",
+   "count": 4,
+   "at": "2026-12-07T18:17:10+00:00"
+  },
+  {
+   "bot": "dcdc37da",
+   "label": "Sent a reply",
+   "count": 2,
+   "at": "2026-12-07T18:08:37+00:00"
+  },
+  {
+   "bot": "af7a50aa",
+   "label": "Sent a reply",
+   "count": 1,
+   "at": "2026-12-07T18:08:36+00:00"
+  },
+  {
+   "bot": "3c5467ab",
+   "label": "Sent a reply",
+   "count": 2,
+   "at": "2026-12-07T17:54:02+00:00"
+  },
+  {
+   "bot": "3c5467ab",
+   "label": "Shared a video",
+   "count": 2,
+   "at": "2026-12-07T17:54:02+00:00"
+  },
+  {
+   "bot": "3c5467ab",
+   "label": "Received a request",
+   "count": 1,
+   "at": "2026-12-07T17:53:49+00:00"
+  },
+  {
+   "bot": "dcdc37da",
+   "label": "Sent a reply",
+   "count": 7,
+   "at": "2026-12-07T17:25:48+00:00"
+  },
+  {
+   "bot": "af7a50aa",
+   "label": "Sent a reply",
+   "count": 1,
+   "at": "2026-12-07T17:25:46+00:00"
+  },
+  {
+   "bot": "af7a50aa",
+   "label": "Shared a video",
+   "count": 1,
+   "at": "2026-12-07T17:25:45+00:00"
+  },
+  {
+   "bot": "dcdc37da",
+   "label": "Received a request",
+   "count": 3,
+   "at": "2026-12-07T17:22:38+00:00"
+  },
+  {
+   "bot": "dcdc37da",
+   "label": "Shared an image",
+   "count": 10,
+   "at": "2026-12-07T17:22:38+00:00"
+  },
+  {
+   "bot": "dcdc37da",
+   "label": "Shared a video",
+   "count": 1,
+   "at": "2026-12-07T17:22:38+00:00"
+  },
+  {
+   "bot": "3c5467ab",
+   "label": "Sent a reply",
+   "count": 13,
+   "at": "2026-12-07T17:18:28+00:00"
+  },
+  {
+   "bot": "3c5467ab",
+   "label": "Received a request",
+   "count": 5,
+   "at": "2026-12-07T17:15:39+00:00"
+  },
+  {
+   "bot": "3c5467ab",
+   "label": "Sent a reply",
+   "count": 4,
+   "at": "2026-12-07T16:59:53+00:00"
+  },
+  {
+   "bot": "dcdc37da",
+   "label": "Sent a reply",
+   "count": 1,
+   "at": "2026-12-07T16:59:51+00:00"
+  },
+  {
+   "bot": "3c5467ab",
+   "label": "Received a request",
+   "count": 2,
+   "at": "2026-12-07T16:59:11+00:00"
+  },
+  {
+   "bot": "3c5467ab",
+   "label": "Shared a table",
+   "count": 14,
+   "at": "2026-12-07T16:59:11+00:00"
+  },
+  {
+   "bot": "dcdc37da",
+   "label": "Sent a reply",
+   "count": 2,
+   "at": "2026-12-07T09:12:24+00:00"
+  },
+  {
+   "bot": "6bad0ddb",
+   "label": "Sent a reply",
+   "count": 1,
+   "at": "2026-12-07T09:12:10+00:00"
+  },
+  {
+   "bot": "9c703c96",
+   "label": "Sent a reply",
+   "count": 2,
+   "at": "2026-12-07T05:11:05+00:00"
+  },
+  {
+   "bot": "e5d15dfe",
+   "label": "Sent a reply",
+   "count": 14,
+   "at": "2026-12-06T22:12:25+00:00"
+  },
+  {
+   "bot": "e5d15dfe",
+   "label": "Received a request",
+   "count": 7,
+   "at": "2026-12-06T22:12:11+00:00"
+  },
+  {
+   "bot": "e5d15dfe",
+   "label": "Sent a reply",
+   "count": 9,
+   "at": "2026-12-06T21:58:43+00:00"
+  },
+  {
+   "bot": "e5d15dfe",
+   "label": "Received a request",
+   "count": 4,
+   "at": "2026-12-06T21:57:54+00:00"
+  },
+  {
+   "bot": "dcdc37da",
+   "label": "Sent a reply",
+   "count": 8,
+   "at": "2026-12-06T21:45:56+00:00"
+  },
+  {
+   "bot": "3c5467ab",
+   "label": "Sent a reply",
+   "count": 15,
+   "at": "2026-12-06T21:45:09+00:00"
+  },
+  {
+   "bot": "3c5467ab",
+   "label": "Received a request",
+   "count": 7,
+   "at": "2026-12-06T21:44:55+00:00"
+  },
+  {
+   "bot": "3c5467ab",
+   "label": "Shared a video",
+   "count": 4,
+   "at": "2026-12-06T21:43:45+00:00"
+  },
+  {
+   "bot": "e5d15dfe",
+   "label": "Sent a reply",
+   "count": 2,
+   "at": "2026-12-06T19:55:04+00:00"
+  },
+  {
+   "bot": "e5d15dfe",
+   "label": "Received a request",
+   "count": 1,
+   "at": "2026-12-06T19:54:53+00:00"
+  },
+  {
+   "bot": "002357f0",
+   "label": "Sent a reply",
+   "count": 1,
+   "at": "2026-12-06T18:30:06+00:00"
+  },
+  {
+   "bot": "dd586fb7",
+   "label": "Sent a reply",
+   "count": 1,
+   "at": "2026-12-06T18:06:30+00:00"
+  },
+  {
+   "bot": "9c703c96",
+   "label": "Sent a reply",
+   "count": 1,
+   "at": "2026-12-06T10:16:25+00:00"
+  },
+  {
+   "bot": "9c703c96",
+   "label": "Sent a reply",
+   "count": 1,
+   "at": "2026-12-06T07:36:10+00:00"
+  },
+  {
+   "bot": "9c703c96",
+   "label": "Sent a reply",
+   "count": 1,
+   "at": "2026-12-06T05:14:28+00:00"
+  },
+  {
+   "bot": "e5d15dfe",
+   "label": "Sent a reply",
+   "count": 1,
+   "at": "2026-12-05T19:54:24+00:00"
+  },
+  {
+   "bot": "9c703c96",
+   "label": "Sent a reply",
+   "count": 1,
+   "at": "2026-12-05T19:15:18+00:00"
+  },
+  {
+   "bot": "9c703c96",
+   "label": "Sent a reply",
+   "count": 1,
+   "at": "2026-12-05T13:16:35+00:00"
+  },
+  {
+   "bot": "e5d15dfe",
+   "label": "Sent a reply",
+   "count": 16,
+   "at": "2026-12-05T10:50:58+00:00"
+  },
+  {
+   "bot": "e5d15dfe",
+   "label": "Received a request",
+   "count": 9,
+   "at": "2026-12-05T10:49:22+00:00"
+  }
+ ],
+ "totals": {
+  "bots": 19,
+  "active_24h": 11,
+  "events_24h": 148
+ }
+}
