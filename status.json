@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-08T13:24:59+00:00",
+ "generated_at": "2026-12-08T13:27:23+00:00",
  "tz": "Europe/London",
  "tz_abbr": "GMT",
  "clusters": [
@@ -186,7 +186,7 @@
    "role": "SEO + content + speed + a11y + CRO + schema audit.",
    "cluster": "research",
    "last_active": "2026-12-08T12:56:53+00:00",
-   "status": "active",
+   "status": "recent",
    "counts": {
     "h24": 9,
     "d7": 9
