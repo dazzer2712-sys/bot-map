@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-08T13:27:23+00:00",
+ "generated_at": "2026-12-08T13:53:25+00:00",
  "tz": "Europe/London",
  "tz_abbr": "GMT",
  "clusters": [
@@ -101,11 +101,11 @@
    "name": "dr eggbot",
    "role": "Designs high-quality Grok Bots.",
    "cluster": "helpers",
-   "last_active": "2026-12-08T13:18:35+00:00",
+   "last_active": "2026-12-08T13:24:26+00:00",
    "status": "active",
    "counts": {
-    "h24": 80,
-    "d7": 340
+    "h24": 82,
+    "d7": 342
    }
   },
   {
@@ -114,7 +114,7 @@
    "role": "Builds and keeps running a live, animated map of every bot you run, grouped by role, with an…",
    "cluster": "helpers",
    "last_active": "2026-12-08T13:00:18+00:00",
-   "status": "active",
+   "status": "recent",
    "counts": {
     "h24": 7,
     "d7": 7
@@ -138,7 +138,7 @@
    "role": "A Black Friday and holiday sale scout that watches the categories, brands, and items you care…",
    "cluster": "research",
    "last_active": "2026-12-08T13:14:22+00:00",
-   "status": "active",
+   "status": "recent",
    "counts": {
     "h24": 4,
     "d7": 4
@@ -149,11 +149,11 @@
    "name": "Homer",
    "role": "Home Assistant caretaker for your home.",
    "cluster": "home",
-   "last_active": "2026-12-08T07:44:10+00:00",
+   "last_active": "2026-12-08T13:23:23+00:00",
    "status": "recent",
    "counts": {
-    "h24": 2,
-    "d7": 155
+    "h24": 3,
+    "d7": 156
    }
   },
   {
@@ -198,7 +198,7 @@
    "role": "A personal motion graphic designer.",
    "cluster": "crime",
    "last_active": "2026-12-08T13:10:51+00:00",
-   "status": "active",
+   "status": "recent",
    "counts": {
     "h24": 4,
     "d7": 4
@@ -234,10 +234,10 @@
    "role": "Main helper and coordinator.",
    "cluster": "helpers",
    "last_active": "2026-12-08T13:21:31+00:00",
-   "status": "active",
+   "status": "recent",
    "counts": {
     "h24": 22,
-    "d7": 198
+    "d7": 162
    }
   },
   {
@@ -267,6 +267,24 @@
  ],
  "events": [
   {
+   "bot": "3c5467ab",
+   "label": "Sent a reply",
+   "count": 4,
+   "at": "2026-12-08T13:24:26+00:00"
+  },
+  {
+   "bot": "3c5467ab",
+   "label": "Shared a video",
+   "count": 2,
+   "at": "2026-12-08T13:24:23+00:00"
+  },
+  {
+   "bot": "9c703c96",
+   "label": "Sent a reply",
+   "count": 1,
+   "at": "2026-12-08T13:23:23+00:00"
+  },
+  {
    "bot": "e5d15dfe",
    "label": "Sent a reply",
    "count": 2,
@@ -280,12 +298,6 @@
   },
   {
    "bot": "3c5467ab",
-   "label": "Sent a reply",
-   "count": 3,
-   "at": "2026-12-08T13:18:35+00:00"
-  },
-  {
-   "bot": "3c5467ab",
    "label": "Received a request",
    "count": 2,
    "at": "2026-12-08T13:18:30+00:00"
@@ -295,12 +307,6 @@
    "label": "Sent a reply",
    "count": 1,
    "at": "2026-12-08T13:14:22+00:00"
-  },
-  {
-   "bot": "3c5467ab",
-   "label": "Shared a video",
-   "count": 1,
-   "at": "2026-12-08T13:11:46+00:00"
   },
   {
    "bot": "cdd89556",
@@ -739,17 +745,11 @@
    "label": "Sent a reply",
    "count": 2,
    "at": "2026-12-06T19:55:04+00:00"
-  },
-  {
-   "bot": "e5d15dfe",
-   "label": "Received a request",
-   "count": 1,
-   "at": "2026-12-06T19:54:53+00:00"
   }
  ],
  "totals": {
   "bots": 19,
   "active_24h": 11,
-  "events_24h": 167
+  "events_24h": 170
  }
 }
