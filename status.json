@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-09T18:17:14+00:00",
+ "generated_at": "2026-12-09T21:10:17+00:00",
  "tz": "Europe/London",
  "tz_abbr": "GMT",
  "clusters": [
@@ -83,9 +83,9 @@
    "role": "Finds out what's hot on the internet when you ask a question.",
    "cluster": "research",
    "last_active": "2026-12-08T20:05:30+00:00",
-   "status": "recent",
+   "status": "idle",
    "counts": {
-    "h24": 5,
+    "h24": 0,
     "d7": 7
    }
   },
@@ -119,9 +119,9 @@
    "role": "Your social algorithm watcher.",
    "cluster": "other",
    "last_active": "2026-12-08T20:17:27+00:00",
-   "status": "recent",
+   "status": "idle",
    "counts": {
-    "h24": 5,
+    "h24": 0,
     "d7": 5
    }
   },
@@ -131,9 +131,9 @@
    "role": "Your fact-checker.",
    "cluster": "other",
    "last_active": "2026-12-08T20:17:17+00:00",
-   "status": "recent",
+   "status": "idle",
    "counts": {
-    "h24": 4,
+    "h24": 0,
     "d7": 4
    }
   },
@@ -181,8 +181,8 @@
    "last_active": "2026-12-09T10:08:57+00:00",
    "status": "recent",
    "counts": {
-    "h24": 13,
-    "d7": 83
+    "h24": 7,
+    "d7": 53
    }
   },
   {
@@ -202,11 +202,11 @@
    "name": "LOF Creator",
    "role": "Content creator for Low On Fuel Cafe, a biker and family cafe.",
    "cluster": "lof",
-   "last_active": "2026-12-09T08:23:16+00:00",
+   "last_active": "2026-12-09T18:55:15+00:00",
    "status": "recent",
    "counts": {
-    "h24": 4,
-    "d7": 25
+    "h24": 3,
+    "d7": 26
    }
   },
   {
@@ -227,9 +227,9 @@
    "role": "Your family logistics helper.",
    "cluster": "other",
    "last_active": "2026-12-08T20:46:37+00:00",
-   "status": "recent",
+   "status": "idle",
    "counts": {
-    "h24": 12,
+    "h24": 0,
     "d7": 12
    }
   },
@@ -239,9 +239,9 @@
    "role": "Perkins, your developmental editor.",
    "cluster": "other",
    "last_active": "2026-12-08T20:47:16+00:00",
-   "status": "recent",
+   "status": "idle",
    "counts": {
-    "h24": 8,
+    "h24": 0,
     "d7": 8
    }
   },
@@ -251,9 +251,9 @@
    "role": "A personal motion graphic designer.",
    "cluster": "crime",
    "last_active": "2026-12-08T20:08:07+00:00",
-   "status": "recent",
+   "status": "idle",
    "counts": {
-    "h24": 4,
+    "h24": 0,
     "d7": 27
    }
   },
@@ -262,11 +262,11 @@
    "name": "Low On Fuel",
    "role": "Group chat.",
    "cluster": "lof",
-   "last_active": "2026-12-09T17:03:49+00:00",
+   "last_active": "2026-12-09T19:31:37+00:00",
    "status": "recent",
    "counts": {
-    "h24": 19,
-    "d7": 94
+    "h24": 20,
+    "d7": 96
    }
   },
   {
@@ -286,11 +286,11 @@
    "name": "Da Boss · Chief of Staff",
    "role": "You's Chief of Staff and first point of contact.",
    "cluster": "other",
-   "last_active": "2026-12-09T17:03:08+00:00",
-   "status": "recent",
+   "last_active": "2026-12-09T20:52:09+00:00",
+   "status": "active",
    "counts": {
-    "h24": 49,
-    "d7": 205
+    "h24": 37,
+    "d7": 226
    }
   },
   {
@@ -299,9 +299,9 @@
    "role": "Removes your home address, phones, and emails from people-search sites, data brokers, and…",
    "cluster": "helpers",
    "last_active": "2026-12-08T19:52:49+00:00",
-   "status": "recent",
+   "status": "idle",
    "counts": {
-    "h24": 6,
+    "h24": 0,
     "d7": 8
    }
   },
@@ -319,6 +319,72 @@
   }
  ],
  "events": [
+  {
+   "bot": "e5d15dfe",
+   "label": "Sent a reply",
+   "count": 2,
+   "at": "2026-12-09T20:52:09+00:00"
+  },
+  {
+   "bot": "e5d15dfe",
+   "label": "Shared a document",
+   "count": 1,
+   "at": "2026-12-09T20:52:07+00:00"
+  },
+  {
+   "bot": "e5d15dfe",
+   "label": "Sent a reply",
+   "count": 5,
+   "at": "2026-12-09T20:23:01+00:00"
+  },
+  {
+   "bot": "e5d15dfe",
+   "label": "Received a request",
+   "count": 2,
+   "at": "2026-12-09T20:22:30+00:00"
+  },
+  {
+   "bot": "e5d15dfe",
+   "label": "Sent a reply",
+   "count": 4,
+   "at": "2026-12-09T19:59:36+00:00"
+  },
+  {
+   "bot": "dcdc37da",
+   "label": "Sent a reply",
+   "count": 2,
+   "at": "2026-12-09T19:31:37+00:00"
+  },
+  {
+   "bot": "e5d15dfe",
+   "label": "Received a request",
+   "count": 1,
+   "at": "2026-12-09T19:30:44+00:00"
+  },
+  {
+   "bot": "e5d15dfe",
+   "label": "Sent a reply",
+   "count": 4,
+   "at": "2026-12-09T19:28:44+00:00"
+  },
+  {
+   "bot": "e5d15dfe",
+   "label": "Received a request",
+   "count": 2,
+   "at": "2026-12-09T19:28:37+00:00"
+  },
+  {
+   "bot": "e5d15dfe",
+   "label": "Shared an image",
+   "count": 2,
+   "at": "2026-12-09T19:25:42+00:00"
+  },
+  {
+   "bot": "af7a50aa",
+   "label": "Sent a reply",
+   "count": 1,
+   "at": "2026-12-09T18:55:15+00:00"
+  },
   {
    "bot": "dcdc37da",
    "label": "Sent a reply",
@@ -732,77 +798,11 @@
    "label": "Sent a reply",
    "count": 1,
    "at": "2026-12-08T14:40:27+00:00"
-  },
-  {
-   "bot": "60684f2c",
-   "label": "Received a request",
-   "count": 1,
-   "at": "2026-12-08T14:40:25+00:00"
-  },
-  {
-   "bot": "dcdc37da",
-   "label": "Sent a reply",
-   "count": 10,
-   "at": "2026-12-08T14:22:45+00:00"
-  },
-  {
-   "bot": "cdd89556",
-   "label": "Sent a reply",
-   "count": 3,
-   "at": "2026-12-08T14:22:17+00:00"
-  },
-  {
-   "bot": "cdd89556",
-   "label": "Shared a video",
-   "count": 1,
-   "at": "2026-12-08T14:22:13+00:00"
-  },
-  {
-   "bot": "e5d15dfe",
-   "label": "Sent a reply",
-   "count": 2,
-   "at": "2026-12-08T14:20:42+00:00"
-  },
-  {
-   "bot": "dcdc37da",
-   "label": "Received a request",
-   "count": 3,
-   "at": "2026-12-08T14:14:29+00:00"
-  },
-  {
-   "bot": "cdd89556",
-   "label": "Sent a reply",
-   "count": 1,
-   "at": "2026-12-08T13:41:41+00:00"
-  },
-  {
-   "bot": "cdd89556",
-   "label": "Shared a video",
-   "count": 1,
-   "at": "2026-12-08T13:41:39+00:00"
-  },
-  {
-   "bot": "3c5467ab",
-   "label": "Sent a reply",
-   "count": 4,
-   "at": "2026-12-08T13:24:26+00:00"
-  },
-  {
-   "bot": "3c5467ab",
-   "label": "Shared a video",
-   "count": 2,
-   "at": "2026-12-08T13:24:23+00:00"
-  },
-  {
-   "bot": "9c703c96",
-   "label": "Sent a reply",
-   "count": 1,
-   "at": "2026-12-08T13:23:23+00:00"
   }
  ],
  "totals": {
   "bots": 23,
-  "active_24h": 12,
-  "events_24h": 130
+  "active_24h": 5,
+  "events_24h": 68
  }
 }
