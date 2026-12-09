@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-09T12:09:14+00:00",
+ "generated_at": "2026-12-09T15:09:58+00:00",
  "tz": "Europe/London",
  "tz_abbr": "GMT",
  "clusters": [
@@ -107,10 +107,10 @@
    "role": "Designs high-quality Grok Bots.",
    "cluster": "helpers",
    "last_active": "2026-12-08T13:24:26+00:00",
-   "status": "recent",
+   "status": "idle",
    "counts": {
-    "h24": 15,
-    "d7": 324
+    "h24": 0,
+    "d7": 320
    }
   },
   {
@@ -143,9 +143,9 @@
    "role": "Builds and keeps running a live, animated map of every bot you run, grouped by role, with an…",
    "cluster": "helpers",
    "last_active": "2026-12-08T14:40:48+00:00",
-   "status": "recent",
+   "status": "idle",
    "counts": {
-    "h24": 8,
+    "h24": 0,
     "d7": 10
    }
   },
@@ -167,9 +167,9 @@
    "role": "A Black Friday and holiday sale scout that watches the categories, brands, and items you care…",
    "cluster": "research",
    "last_active": "2026-12-08T13:14:22+00:00",
-   "status": "recent",
+   "status": "idle",
    "counts": {
-    "h24": 3,
+    "h24": 0,
     "d7": 4
    }
   },
@@ -181,8 +181,8 @@
    "last_active": "2026-12-09T05:29:36+00:00",
    "status": "recent",
    "counts": {
-    "h24": 20,
-    "d7": 141
+    "h24": 14,
+    "d7": 109
    }
   },
   {
@@ -215,9 +215,9 @@
    "role": "SEO + content + speed + a11y + CRO + schema audit.",
    "cluster": "research",
    "last_active": "2026-12-08T12:56:53+00:00",
-   "status": "recent",
+   "status": "idle",
    "counts": {
-    "h24": 7,
+    "h24": 0,
     "d7": 9
    }
   },
@@ -253,7 +253,7 @@
    "last_active": "2026-12-08T20:08:07+00:00",
    "status": "recent",
    "counts": {
-    "h24": 25,
+    "h24": 9,
     "d7": 27
    }
   },
@@ -265,7 +265,7 @@
    "last_active": "2026-12-08T18:53:32+00:00",
    "status": "recent",
    "counts": {
-    "h24": 18,
+    "h24": 1,
     "d7": 76
    }
   },
@@ -289,7 +289,7 @@
    "last_active": "2026-12-08T21:17:37+00:00",
    "status": "recent",
    "counts": {
-    "h24": 65,
+    "h24": 44,
     "d7": 193
    }
   },
@@ -802,7 +802,7 @@
  ],
  "totals": {
   "bots": 23,
-  "active_24h": 15,
-  "events_24h": 203
+  "active_24h": 11,
+  "events_24h": 110
  }
 }
