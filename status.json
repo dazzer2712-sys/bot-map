@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-08T21:10:15+00:00",
+ "generated_at": "2026-12-09T00:18:25+00:00",
  "tz": "Europe/London",
  "tz_abbr": "GMT",
  "clusters": [
@@ -109,7 +109,7 @@
    "last_active": "2026-12-08T13:24:26+00:00",
    "status": "recent",
    "counts": {
-    "h24": 29,
+    "h24": 19,
     "d7": 342
    }
   },
@@ -227,7 +227,7 @@
    "role": "Your family logistics helper.",
    "cluster": "other",
    "last_active": "2026-12-08T20:46:37+00:00",
-   "status": "active",
+   "status": "recent",
    "counts": {
     "h24": 12,
     "d7": 12
@@ -239,7 +239,7 @@
    "role": "Perkins, your developmental editor.",
    "cluster": "other",
    "last_active": "2026-12-08T20:47:16+00:00",
-   "status": "active",
+   "status": "recent",
    "counts": {
     "h24": 8,
     "d7": 8
@@ -286,11 +286,11 @@
    "name": "Da Boss · Chief of Staff",
    "role": "You's Chief of Staff and first point of contact.",
    "cluster": "other",
-   "last_active": "2026-12-08T20:59:26+00:00",
-   "status": "active",
+   "last_active": "2026-12-08T21:17:37+00:00",
+   "status": "recent",
    "counts": {
-    "h24": 77,
-    "d7": 201
+    "h24": 73,
+    "d7": 203
    }
   },
   {
@@ -319,6 +319,18 @@
   }
  ],
  "events": [
+  {
+   "bot": "e5d15dfe",
+   "label": "Sent a reply",
+   "count": 1,
+   "at": "2026-12-08T21:17:37+00:00"
+  },
+  {
+   "bot": "e5d15dfe",
+   "label": "Shared a video",
+   "count": 1,
+   "at": "2026-12-08T21:17:29+00:00"
+  },
   {
    "bot": "e5d15dfe",
    "label": "Sent a reply",
@@ -786,23 +798,11 @@
    "label": "Received a request",
    "count": 2,
    "at": "2026-12-08T12:52:55+00:00"
-  },
-  {
-   "bot": "60684f2c",
-   "label": "Sent a reply",
-   "count": 4,
-   "at": "2026-12-08T12:50:09+00:00"
-  },
-  {
-   "bot": "8ec93c56",
-   "label": "Sent a reply",
-   "count": 2,
-   "at": "2026-12-08T12:49:39+00:00"
   }
  ],
  "totals": {
   "bots": 23,
   "active_24h": 15,
-  "events_24h": 238
+  "events_24h": 224
  }
 }
