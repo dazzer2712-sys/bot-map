@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-10T09:12:30+00:00",
+ "generated_at": "2026-12-10T12:09:57+00:00",
  "tz": "Europe/London",
  "tz_abbr": "GMT",
  "clusters": [
@@ -179,9 +179,9 @@
    "role": "Home Assistant caretaker for your home.",
    "cluster": "home",
    "last_active": "2026-12-09T10:08:57+00:00",
-   "status": "recent",
+   "status": "idle",
    "counts": {
-    "h24": 1,
+    "h24": 0,
     "d7": 51
    }
   },
@@ -802,7 +802,7 @@
  ],
  "totals": {
   "bots": 23,
-  "active_24h": 4,
-  "events_24h": 56
+  "active_24h": 3,
+  "events_24h": 55
  }
 }
