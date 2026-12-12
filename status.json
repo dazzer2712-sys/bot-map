@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-12T12:15:43+00:00",
+ "generated_at": "2026-12-12T15:18:24+00:00",
  "tz": "Europe/London",
  "tz_abbr": "GMT",
  "clusters": [
@@ -182,7 +182,7 @@
    "status": "idle",
    "counts": {
     "h24": 0,
-    "d7": 47
+    "d7": 46
    }
   },
   {
@@ -287,7 +287,7 @@
    "role": "You's Chief of Staff and first point of contact.",
    "cluster": "other",
    "last_active": "2026-12-12T12:05:38+00:00",
-   "status": "active",
+   "status": "recent",
    "counts": {
     "h24": 33,
     "d7": 259
