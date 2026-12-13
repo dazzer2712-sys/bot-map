@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-13T18:17:55+00:00",
+ "generated_at": "2026-12-13T21:10:24+00:00",
  "tz": "Europe/London",
  "tz_abbr": "GMT",
  "clusters": [
@@ -47,10 +47,10 @@
    "role": "Your memory keeper.",
    "cluster": "helpers",
    "last_active": "2026-12-06T18:30:06+00:00",
-   "status": "idle",
+   "status": "quiet",
    "counts": {
     "h24": 0,
-    "d7": 1
+    "d7": 0
    }
   },
   {
@@ -263,9 +263,9 @@
    "role": "Group chat.",
    "cluster": "lof",
    "last_active": "2026-12-12T19:59:05+00:00",
-   "status": "recent",
+   "status": "idle",
    "counts": {
-    "h24": 8,
+    "h24": 0,
     "d7": 82
    }
   },
@@ -289,8 +289,8 @@
    "last_active": "2026-12-12T22:01:50+00:00",
    "status": "recent",
    "counts": {
-    "h24": 25,
-    "d7": 283
+    "h24": 20,
+    "d7": 280
    }
   },
   {
@@ -802,7 +802,7 @@
  ],
  "totals": {
   "bots": 23,
-  "active_24h": 2,
-  "events_24h": 33
+  "active_24h": 1,
+  "events_24h": 20
  }
 }
