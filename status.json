@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-13T00:09:26+00:00",
+ "generated_at": "2026-12-13T06:18:16+00:00",
  "tz": "Europe/London",
  "tz_abbr": "GMT",
  "clusters": [
@@ -182,7 +182,7 @@
    "status": "idle",
    "counts": {
     "h24": 0,
-    "d7": 45
+    "d7": 44
    }
   },
   {
