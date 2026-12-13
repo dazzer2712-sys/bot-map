@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-12T21:17:14+00:00",
+ "generated_at": "2026-12-13T00:09:26+00:00",
  "tz": "Europe/London",
  "tz_abbr": "GMT",
  "clusters": [
@@ -286,11 +286,11 @@
    "name": "Da Boss · Chief of Staff",
    "role": "You's Chief of Staff and first point of contact.",
    "cluster": "other",
-   "last_active": "2026-12-12T21:13:25+00:00",
-   "status": "active",
+   "last_active": "2026-12-12T22:01:50+00:00",
+   "status": "recent",
    "counts": {
-    "h24": 25,
-    "d7": 266
+    "h24": 29,
+    "d7": 283
    }
   },
   {
@@ -322,14 +322,38 @@
   {
    "bot": "e5d15dfe",
    "label": "Sent a reply",
-   "count": 2,
-   "at": "2026-12-12T21:13:25+00:00"
+   "count": 1,
+   "at": "2026-12-12T22:01:50+00:00"
+  },
+  {
+   "bot": "e5d15dfe",
+   "label": "Sent a reply",
+   "count": 8,
+   "at": "2026-12-12T21:51:49+00:00"
   },
   {
    "bot": "e5d15dfe",
    "label": "Received a request",
+   "count": 3,
+   "at": "2026-12-12T21:47:30+00:00"
+  },
+  {
+   "bot": "e5d15dfe",
+   "label": "Shared a video",
    "count": 1,
-   "at": "2026-12-12T21:12:33+00:00"
+   "at": "2026-12-12T21:34:48+00:00"
+  },
+  {
+   "bot": "e5d15dfe",
+   "label": "Sent a reply",
+   "count": 5,
+   "at": "2026-12-12T21:27:01+00:00"
+  },
+  {
+   "bot": "e5d15dfe",
+   "label": "Received a request",
+   "count": 2,
+   "at": "2026-12-12T21:21:55+00:00"
   },
   {
    "bot": "dcdc37da",
@@ -774,35 +798,11 @@
    "label": "Sent a reply",
    "count": 6,
    "at": "2026-12-09T16:41:20+00:00"
-  },
-  {
-   "bot": "dcdc37da",
-   "label": "Sent a reply",
-   "count": 5,
-   "at": "2026-12-09T16:40:17+00:00"
-  },
-  {
-   "bot": "e5d15dfe",
-   "label": "Received a request",
-   "count": 4,
-   "at": "2026-12-09T16:39:34+00:00"
-  },
-  {
-   "bot": "dcdc37da",
-   "label": "Received a request",
-   "count": 1,
-   "at": "2026-12-09T16:39:21+00:00"
-  },
-  {
-   "bot": "dcdc37da",
-   "label": "Shared an image",
-   "count": 4,
-   "at": "2026-12-09T16:38:52+00:00"
   }
  ],
  "totals": {
   "bots": 23,
   "active_24h": 4,
-  "events_24h": 36
+  "events_24h": 40
  }
 }
