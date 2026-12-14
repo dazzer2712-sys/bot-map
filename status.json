@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-14T18:15:57+00:00",
+ "generated_at": "2026-12-14T21:11:38+00:00",
  "tz": "Europe/London",
  "tz_abbr": "GMT",
  "clusters": [
@@ -47,9 +47,9 @@
    "role": "Your memory keeper.",
    "cluster": "helpers",
    "last_active": "2026-12-13T18:29:43+00:00",
-   "status": "recent",
+   "status": "idle",
    "counts": {
-    "h24": 1,
+    "h24": 0,
     "d7": 1
    }
   },
@@ -110,7 +110,7 @@
    "status": "idle",
    "counts": {
     "h24": 0,
-    "d7": 33
+    "d7": 29
    }
   },
   {
@@ -166,11 +166,11 @@
    "name": "Deal Hunter",
    "role": "A Black Friday and holiday sale scout that watches the categories, brands, and items you care…",
    "cluster": "research",
-   "last_active": "2026-12-14T08:29:08+00:00",
+   "last_active": "2026-12-14T18:38:50+00:00",
    "status": "recent",
    "counts": {
-    "h24": 1,
-    "d7": 10
+    "h24": 9,
+    "d7": 18
    }
   },
   {
@@ -178,11 +178,11 @@
    "name": "Homer",
    "role": "Home Assistant caretaker for your home.",
    "cluster": "home",
-   "last_active": "2026-12-14T14:05:40+00:00",
+   "last_active": "2026-12-14T19:26:07+00:00",
    "status": "recent",
    "counts": {
-    "h24": 13,
-    "d7": 54
+    "h24": 67,
+    "d7": 108
    }
   },
   {
@@ -203,10 +203,10 @@
    "role": "Content creator for Low On Fuel Cafe, a biker and family cafe.",
    "cluster": "lof",
    "last_active": "2026-12-13T18:45:53+00:00",
-   "status": "recent",
+   "status": "idle",
    "counts": {
-    "h24": 1,
-    "d7": 20
+    "h24": 0,
+    "d7": 18
    }
   },
   {
@@ -266,7 +266,7 @@
    "status": "recent",
    "counts": {
     "h24": 1,
-    "d7": 49
+    "d7": 48
    }
   },
   {
@@ -286,11 +286,11 @@
    "name": "Da Boss · Chief of Staff",
    "role": "You's Chief of Staff and first point of contact.",
    "cluster": "other",
-   "last_active": "2026-12-14T16:48:10+00:00",
-   "status": "recent",
+   "last_active": "2026-12-14T20:53:39+00:00",
+   "status": "active",
    "counts": {
-    "h24": 72,
-    "d7": 324
+    "h24": 134,
+    "d7": 391
    }
   },
   {
@@ -319,6 +319,120 @@
   }
  ],
  "events": [
+  {
+   "bot": "e5d15dfe",
+   "label": "Sent a reply",
+   "count": 6,
+   "at": "2026-12-14T20:53:39+00:00"
+  },
+  {
+   "bot": "e5d15dfe",
+   "label": "Received a request",
+   "count": 4,
+   "at": "2026-12-14T20:43:06+00:00"
+  },
+  {
+   "bot": "e5d15dfe",
+   "label": "Shared an image",
+   "count": 1,
+   "at": "2026-12-14T20:35:44+00:00"
+  },
+  {
+   "bot": "e5d15dfe",
+   "label": "Sent a reply",
+   "count": 4,
+   "at": "2026-12-14T20:17:09+00:00"
+  },
+  {
+   "bot": "e5d15dfe",
+   "label": "Received a request",
+   "count": 2,
+   "at": "2026-12-14T20:15:50+00:00"
+  },
+  {
+   "bot": "e5d15dfe",
+   "label": "Sent a reply",
+   "count": 30,
+   "at": "2026-12-14T19:59:09+00:00"
+  },
+  {
+   "bot": "e5d15dfe",
+   "label": "Received a request",
+   "count": 15,
+   "at": "2026-12-14T19:58:55+00:00"
+  },
+  {
+   "bot": "e5d15dfe",
+   "label": "Shared a file",
+   "count": 1,
+   "at": "2026-12-14T19:55:39+00:00"
+  },
+  {
+   "bot": "e5d15dfe",
+   "label": "Shared an image",
+   "count": 1,
+   "at": "2026-12-14T19:33:25+00:00"
+  },
+  {
+   "bot": "9c703c96",
+   "label": "Sent a reply",
+   "count": 19,
+   "at": "2026-12-14T19:26:07+00:00"
+  },
+  {
+   "bot": "9c703c96",
+   "label": "Received a request",
+   "count": 12,
+   "at": "2026-12-14T19:25:41+00:00"
+  },
+  {
+   "bot": "9c703c96",
+   "label": "Sent a reply",
+   "count": 14,
+   "at": "2026-12-14T18:59:59+00:00"
+  },
+  {
+   "bot": "9c703c96",
+   "label": "Received a request",
+   "count": 9,
+   "at": "2026-12-14T18:59:52+00:00"
+  },
+  {
+   "bot": "e5d15dfe",
+   "label": "Sent a reply",
+   "count": 3,
+   "at": "2026-12-14T18:56:54+00:00"
+  },
+  {
+   "bot": "e5d15dfe",
+   "label": "Received a request",
+   "count": 1,
+   "at": "2026-12-14T18:46:51+00:00"
+  },
+  {
+   "bot": "8ec93c56",
+   "label": "Sent a reply",
+   "count": 5,
+   "at": "2026-12-14T18:38:50+00:00"
+  },
+  {
+   "bot": "8ec93c56",
+   "label": "Received a request",
+   "count": 1,
+   "at": "2026-12-14T18:36:50+00:00"
+  },
+  {
+   "bot": "8ec93c56",
+   "label": "Sent a reply",
+   "count": 1,
+   "at": "2026-12-14T18:29:52+00:00"
+  },
+  {
+   "bot": "8ec93c56",
+   "label": "Received a request",
+   "count": 1,
+   "at": "2026-12-14T18:29:42+00:00"
+  },
   {
    "bot": "e5d15dfe",
    "label": "Sent a reply",
@@ -684,125 +798,11 @@
    "label": "Shared a video",
    "count": 1,
    "at": "2026-12-11T17:36:49+00:00"
-  },
-  {
-   "bot": "e5d15dfe",
-   "label": "Sent a reply",
-   "count": 6,
-   "at": "2026-12-11T17:29:24+00:00"
-  },
-  {
-   "bot": "e5d15dfe",
-   "label": "Received a request",
-   "count": 3,
-   "at": "2026-12-11T17:24:55+00:00"
-  },
-  {
-   "bot": "e5d15dfe",
-   "label": "Shared a video",
-   "count": 1,
-   "at": "2026-12-11T17:20:24+00:00"
-  },
-  {
-   "bot": "af7a50aa",
-   "label": "Shared a video",
-   "count": 1,
-   "at": "2026-12-11T08:17:06+00:00"
-  },
-  {
-   "bot": "af7a50aa",
-   "label": "Sent a reply",
-   "count": 1,
-   "at": "2026-12-11T08:17:05+00:00"
-  },
-  {
-   "bot": "8ec93c56",
-   "label": "Sent a reply",
-   "count": 1,
-   "at": "2026-12-11T08:08:18+00:00"
-  },
-  {
-   "bot": "e5d15dfe",
-   "label": "Sent a reply",
-   "count": 6,
-   "at": "2026-12-11T06:43:51+00:00"
-  },
-  {
-   "bot": "e5d15dfe",
-   "label": "Received a request",
-   "count": 2,
-   "at": "2026-12-11T06:40:37+00:00"
-  },
-  {
-   "bot": "9c703c96",
-   "label": "Sent a reply",
-   "count": 4,
-   "at": "2026-12-11T06:24:55+00:00"
-  },
-  {
-   "bot": "9c703c96",
-   "label": "Received a request",
-   "count": 1,
-   "at": "2026-12-11T06:12:29+00:00"
-  },
-  {
-   "bot": "9c703c96",
-   "label": "Sent a reply",
-   "count": 2,
-   "at": "2026-12-11T05:09:50+00:00"
-  },
-  {
-   "bot": "e5d15dfe",
-   "label": "Sent a reply",
-   "count": 1,
-   "at": "2026-12-10T20:53:32+00:00"
-  },
-  {
-   "bot": "9c703c96",
-   "label": "Sent a reply",
-   "count": 2,
-   "at": "2026-12-10T18:54:52+00:00"
-  },
-  {
-   "bot": "af7a50aa",
-   "label": "Sent a reply",
-   "count": 1,
-   "at": "2026-12-10T18:50:35+00:00"
-  },
-  {
-   "bot": "e5d15dfe",
-   "label": "Sent a reply",
-   "count": 7,
-   "at": "2026-12-10T18:26:05+00:00"
-  },
-  {
-   "bot": "e5d15dfe",
-   "label": "Received a request",
-   "count": 3,
-   "at": "2026-12-10T18:13:29+00:00"
-  },
-  {
-   "bot": "9c703c96",
-   "label": "Sent a reply",
-   "count": 2,
-   "at": "2026-12-10T18:12:51+00:00"
-  },
-  {
-   "bot": "e5d15dfe",
-   "label": "Sent a reply",
-   "count": 3,
-   "at": "2026-12-10T17:52:18+00:00"
-  },
-  {
-   "bot": "e5d15dfe",
-   "label": "Received a request",
-   "count": 1,
-   "at": "2026-12-10T17:39:31+00:00"
   }
  ],
  "totals": {
   "bots": 23,
-  "active_24h": 7,
-  "events_24h": 90
+  "active_24h": 5,
+  "events_24h": 212
  }
 }
