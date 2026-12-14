@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-14T15:20:09+00:00",
+ "generated_at": "2026-12-14T18:15:57+00:00",
  "tz": "Europe/London",
  "tz_abbr": "GMT",
  "clusters": [
@@ -110,7 +110,7 @@
    "status": "idle",
    "counts": {
     "h24": 0,
-    "d7": 82
+    "d7": 33
    }
   },
   {
@@ -206,7 +206,7 @@
    "status": "recent",
    "counts": {
     "h24": 1,
-    "d7": 23
+    "d7": 20
    }
   },
   {
@@ -266,7 +266,7 @@
    "status": "recent",
    "counts": {
     "h24": 1,
-    "d7": 73
+    "d7": 49
    }
   },
   {
@@ -275,9 +275,9 @@
    "role": "Analyst for Low On Fuel Cafe, a biker and family cafe.",
    "cluster": "lof",
    "last_active": "2026-12-13T18:06:16+00:00",
-   "status": "recent",
+   "status": "idle",
    "counts": {
-    "h24": 1,
+    "h24": 0,
     "d7": 1
    }
   },
@@ -286,11 +286,11 @@
    "name": "Da Boss · Chief of Staff",
    "role": "You's Chief of Staff and first point of contact.",
    "cluster": "other",
-   "last_active": "2026-12-14T14:12:16+00:00",
+   "last_active": "2026-12-14T16:48:10+00:00",
    "status": "recent",
    "counts": {
-    "h24": 37,
-    "d7": 289
+    "h24": 72,
+    "d7": 324
    }
   },
   {
@@ -319,6 +319,36 @@
   }
  ],
  "events": [
+  {
+   "bot": "e5d15dfe",
+   "label": "Sent a reply",
+   "count": 17,
+   "at": "2026-12-14T16:48:10+00:00"
+  },
+  {
+   "bot": "e5d15dfe",
+   "label": "Received a request",
+   "count": 8,
+   "at": "2026-12-14T16:46:43+00:00"
+  },
+  {
+   "bot": "e5d15dfe",
+   "label": "Shared a table",
+   "count": 8,
+   "at": "2026-12-14T16:45:56+00:00"
+  },
+  {
+   "bot": "e5d15dfe",
+   "label": "Sent a reply",
+   "count": 1,
+   "at": "2026-12-14T16:29:26+00:00"
+  },
+  {
+   "bot": "e5d15dfe",
+   "label": "Received a request",
+   "count": 1,
+   "at": "2026-12-14T16:29:16+00:00"
+  },
   {
    "bot": "e5d15dfe",
    "label": "Sent a reply",
@@ -768,41 +798,11 @@
    "label": "Received a request",
    "count": 1,
    "at": "2026-12-10T17:39:31+00:00"
-  },
-  {
-   "bot": "9c703c96",
-   "label": "Sent a reply",
-   "count": 2,
-   "at": "2026-12-10T16:42:05+00:00"
-  },
-  {
-   "bot": "9c703c96",
-   "label": "Received a request",
-   "count": 1,
-   "at": "2026-12-10T16:38:45+00:00"
-  },
-  {
-   "bot": "9c703c96",
-   "label": "Sent a reply",
-   "count": 2,
-   "at": "2026-12-10T16:17:25+00:00"
-  },
-  {
-   "bot": "9c703c96",
-   "label": "Received a request",
-   "count": 1,
-   "at": "2026-12-10T16:11:54+00:00"
-  },
-  {
-   "bot": "e5d15dfe",
-   "label": "Sent a reply",
-   "count": 4,
-   "at": "2026-12-10T15:49:06+00:00"
   }
  ],
  "totals": {
   "bots": 23,
-  "active_24h": 8,
-  "events_24h": 56
+  "active_24h": 7,
+  "events_24h": 90
  }
 }
