@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-15T12:15:25+00:00",
+ "generated_at": "2026-12-15T15:11:54+00:00",
  "tz": "Europe/London",
  "tz_abbr": "GMT",
  "clusters": [
@@ -107,10 +107,10 @@
    "role": "Designs high-quality Grok Bots.",
    "cluster": "helpers",
    "last_active": "2026-12-08T13:24:26+00:00",
-   "status": "idle",
+   "status": "quiet",
    "counts": {
     "h24": 0,
-    "d7": 15
+    "d7": 0
    }
   },
   {
@@ -143,10 +143,10 @@
    "role": "Builds and keeps running a live, animated map of every bot you run, grouped by role, with an…",
    "cluster": "helpers",
    "last_active": "2026-12-08T14:40:48+00:00",
-   "status": "idle",
+   "status": "quiet",
    "counts": {
     "h24": 0,
-    "d7": 8
+    "d7": 0
    }
   },
   {
@@ -170,7 +170,7 @@
    "status": "recent",
    "counts": {
     "h24": 8,
-    "d7": 17
+    "d7": 14
    }
   },
   {
@@ -181,8 +181,8 @@
    "last_active": "2026-12-14T22:13:17+00:00",
    "status": "recent",
    "counts": {
-    "h24": 71,
-    "d7": 110
+    "h24": 58,
+    "d7": 104
    }
   },
   {
@@ -215,10 +215,10 @@
    "role": "SEO + content + speed + a11y + CRO + schema audit.",
    "cluster": "research",
    "last_active": "2026-12-08T12:56:53+00:00",
-   "status": "idle",
+   "status": "quiet",
    "counts": {
     "h24": 0,
-    "d7": 7
+    "d7": 0
    }
   },
   {
@@ -254,7 +254,7 @@
    "status": "idle",
    "counts": {
     "h24": 0,
-    "d7": 25
+    "d7": 9
    }
   },
   {
@@ -266,7 +266,7 @@
    "status": "idle",
    "counts": {
     "h24": 0,
-    "d7": 47
+    "d7": 30
    }
   },
   {
@@ -289,8 +289,8 @@
    "last_active": "2026-12-14T22:29:20+00:00",
    "status": "recent",
    "counts": {
-    "h24": 157,
-    "d7": 421
+    "h24": 147,
+    "d7": 400
    }
   },
   {
@@ -803,6 +803,6 @@
  "totals": {
   "bots": 23,
   "active_24h": 3,
-  "events_24h": 236
+  "events_24h": 213
  }
 }
