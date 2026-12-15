@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-15T15:11:54+00:00",
+ "generated_at": "2026-12-15T18:15:46+00:00",
  "tz": "Europe/London",
  "tz_abbr": "GMT",
  "clusters": [
@@ -166,11 +166,11 @@
    "name": "Deal Hunter",
    "role": "A Black Friday and holiday sale scout that watches the categories, brands, and items you care…",
    "cluster": "research",
-   "last_active": "2026-12-14T18:38:50+00:00",
+   "last_active": "2026-12-15T08:48:39+00:00",
    "status": "recent",
    "counts": {
-    "h24": 8,
-    "d7": 14
+    "h24": 9,
+    "d7": 15
    }
   },
   {
@@ -178,11 +178,11 @@
    "name": "Homer",
    "role": "Home Assistant caretaker for your home.",
    "cluster": "home",
-   "last_active": "2026-12-14T22:13:17+00:00",
+   "last_active": "2026-12-15T05:07:52+00:00",
    "status": "recent",
    "counts": {
-    "h24": 58,
-    "d7": 104
+    "h24": 59,
+    "d7": 103
    }
   },
   {
@@ -254,7 +254,7 @@
    "status": "idle",
    "counts": {
     "h24": 0,
-    "d7": 9
+    "d7": 4
    }
   },
   {
@@ -286,11 +286,11 @@
    "name": "Da Boss · Chief of Staff",
    "role": "You's Chief of Staff and first point of contact.",
    "cluster": "other",
-   "last_active": "2026-12-14T22:29:20+00:00",
-   "status": "recent",
+   "last_active": "2026-12-15T17:59:01+00:00",
+   "status": "active",
    "counts": {
-    "h24": 147,
-    "d7": 400
+    "h24": 131,
+    "d7": 412
    }
   },
   {
@@ -319,6 +319,66 @@
   }
  ],
  "events": [
+  {
+   "bot": "e5d15dfe",
+   "label": "Shared a file",
+   "count": 2,
+   "at": "2026-12-15T17:59:01+00:00"
+  },
+  {
+   "bot": "e5d15dfe",
+   "label": "Sent a reply",
+   "count": 7,
+   "at": "2026-12-15T17:57:07+00:00"
+  },
+  {
+   "bot": "e5d15dfe",
+   "label": "Received a request",
+   "count": 3,
+   "at": "2026-12-15T17:39:43+00:00"
+  },
+  {
+   "bot": "e5d15dfe",
+   "label": "Sent a reply",
+   "count": 2,
+   "at": "2026-12-15T16:00:18+00:00"
+  },
+  {
+   "bot": "e5d15dfe",
+   "label": "Shared a video",
+   "count": 1,
+   "at": "2026-12-15T16:00:13+00:00"
+  },
+  {
+   "bot": "e5d15dfe",
+   "label": "Received a request",
+   "count": 1,
+   "at": "2026-12-15T15:59:53+00:00"
+  },
+  {
+   "bot": "e5d15dfe",
+   "label": "Sent a reply",
+   "count": 1,
+   "at": "2026-12-15T15:00:40+00:00"
+  },
+  {
+   "bot": "8ec93c56",
+   "label": "Sent a reply",
+   "count": 1,
+   "at": "2026-12-15T08:48:39+00:00"
+  },
+  {
+   "bot": "9c703c96",
+   "label": "Sent a reply",
+   "count": 1,
+   "at": "2026-12-15T05:07:52+00:00"
+  },
+  {
+   "bot": "e5d15dfe",
+   "label": "Sent a reply",
+   "count": 2,
+   "at": "2026-12-14T22:32:58+00:00"
+  },
   {
    "bot": "e5d15dfe",
    "label": "Sent a reply",
@@ -738,71 +798,11 @@
    "label": "Shared an image",
    "count": 1,
    "at": "2026-12-12T19:57:54+00:00"
-  },
-  {
-   "bot": "e5d15dfe",
-   "label": "Sent a reply",
-   "count": 4,
-   "at": "2026-12-12T19:46:32+00:00"
-  },
-  {
-   "bot": "e5d15dfe",
-   "label": "Received a request",
-   "count": 1,
-   "at": "2026-12-12T19:46:02+00:00"
-  },
-  {
-   "bot": "e5d15dfe",
-   "label": "Sent a reply",
-   "count": 2,
-   "at": "2026-12-12T12:05:38+00:00"
-  },
-  {
-   "bot": "e5d15dfe",
-   "label": "Received a request",
-   "count": 1,
-   "at": "2026-12-12T12:05:27+00:00"
-  },
-  {
-   "bot": "e5d15dfe",
-   "label": "Shared an image",
-   "count": 1,
-   "at": "2026-12-12T12:05:27+00:00"
-  },
-  {
-   "bot": "af7a50aa",
-   "label": "Shared a video",
-   "count": 1,
-   "at": "2026-12-12T08:21:13+00:00"
-  },
-  {
-   "bot": "af7a50aa",
-   "label": "Sent a reply",
-   "count": 1,
-   "at": "2026-12-12T08:21:11+00:00"
-  },
-  {
-   "bot": "8ec93c56",
-   "label": "Sent a reply",
-   "count": 1,
-   "at": "2026-12-12T08:06:37+00:00"
-  },
-  {
-   "bot": "e5d15dfe",
-   "label": "Sent a reply",
-   "count": 6,
-   "at": "2026-12-11T21:24:18+00:00"
-  },
-  {
-   "bot": "e5d15dfe",
-   "label": "Received a request",
-   "count": 3,
-   "at": "2026-12-11T21:24:01+00:00"
   }
  ],
  "totals": {
   "bots": 23,
   "active_24h": 3,
-  "events_24h": 213
+  "events_24h": 199
  }
 }
