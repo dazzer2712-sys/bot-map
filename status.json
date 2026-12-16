@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-15T21:13:50+00:00",
+ "generated_at": "2026-12-16T00:13:00+00:00",
  "tz": "Europe/London",
  "tz_abbr": "GMT",
  "clusters": [
@@ -181,7 +181,7 @@
    "last_active": "2026-12-15T05:07:52+00:00",
    "status": "recent",
    "counts": {
-    "h24": 5,
+    "h24": 1,
     "d7": 97
    }
   },
@@ -287,10 +287,10 @@
    "role": "You's Chief of Staff and first point of contact.",
    "cluster": "other",
    "last_active": "2026-12-15T20:54:11+00:00",
-   "status": "active",
+   "status": "recent",
    "counts": {
-    "h24": 102,
-    "d7": 416
+    "h24": 56,
+    "d7": 414
    }
   },
   {
@@ -803,6 +803,6 @@
  "totals": {
   "bots": 23,
   "active_24h": 3,
-  "events_24h": 108
+  "events_24h": 58
  }
 }
