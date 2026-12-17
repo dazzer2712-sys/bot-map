@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-16T21:18:48+00:00",
+ "generated_at": "2026-12-17T00:19:06+00:00",
  "tz": "Europe/London",
  "tz_abbr": "GMT",
  "clusters": [
@@ -179,9 +179,9 @@
    "role": "Home Assistant caretaker for your home.",
    "cluster": "home",
    "last_active": "2026-12-15T22:07:19+00:00",
-   "status": "recent",
+   "status": "idle",
    "counts": {
-    "h24": 1,
+    "h24": 0,
     "d7": 91
    }
   },
@@ -286,11 +286,11 @@
    "name": "Da Boss · Chief of Staff",
    "role": "You's Chief of Staff and first point of contact.",
    "cluster": "other",
-   "last_active": "2026-12-16T21:05:28+00:00",
-   "status": "active",
+   "last_active": "2026-12-16T21:22:53+00:00",
+   "status": "recent",
    "counts": {
-    "h24": 155,
-    "d7": 534
+    "h24": 156,
+    "d7": 535
    }
   },
   {
@@ -322,8 +322,8 @@
   {
    "bot": "e5d15dfe",
    "label": "Sent a reply",
-   "count": 3,
-   "at": "2026-12-16T21:05:28+00:00"
+   "count": 4,
+   "at": "2026-12-16T21:22:53+00:00"
   },
   {
    "bot": "e5d15dfe",
@@ -802,7 +802,7 @@
  ],
  "totals": {
   "bots": 23,
-  "active_24h": 4,
+  "active_24h": 3,
   "events_24h": 165
  }
 }
