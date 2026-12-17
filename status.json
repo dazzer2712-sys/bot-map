@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-17T09:15:46+00:00",
+ "generated_at": "2026-12-17T15:20:29+00:00",
  "tz": "Europe/London",
  "tz_abbr": "GMT",
  "clusters": [
@@ -166,11 +166,11 @@
    "name": "Deal Hunter",
    "role": "A Black Friday and holiday sale scout that watches the categories, brands, and items you care…",
    "cluster": "research",
-   "last_active": "2026-12-16T08:12:06+00:00",
-   "status": "idle",
+   "last_active": "2026-12-17T08:15:39+00:00",
+   "status": "recent",
    "counts": {
-    "h24": 0,
-    "d7": 14
+    "h24": 1,
+    "d7": 15
    }
   },
   {
@@ -178,11 +178,11 @@
    "name": "Homer",
    "role": "Home Assistant caretaker for your home.",
    "cluster": "home",
-   "last_active": "2026-12-15T22:07:19+00:00",
-   "status": "idle",
+   "last_active": "2026-12-17T05:09:37+00:00",
+   "status": "recent",
    "counts": {
-    "h24": 0,
-    "d7": 91
+    "h24": 3,
+    "d7": 94
    }
   },
   {
@@ -190,11 +190,11 @@
    "name": "Brian · book",
    "role": "Helping write the book.",
    "cluster": "writing",
-   "last_active": "2026-12-16T06:49:40+00:00",
-   "status": "idle",
+   "last_active": "2026-12-17T08:54:45+00:00",
+   "status": "recent",
    "counts": {
-    "h24": 0,
-    "d7": 8
+    "h24": 2,
+    "d7": 10
    }
   },
   {
@@ -286,11 +286,11 @@
    "name": "Da Boss · Chief of Staff",
    "role": "You's Chief of Staff and first point of contact.",
    "cluster": "other",
-   "last_active": "2026-12-16T21:22:53+00:00",
+   "last_active": "2026-12-17T12:41:43+00:00",
    "status": "recent",
    "counts": {
-    "h24": 154,
-    "d7": 535
+    "h24": 173,
+    "d7": 519
    }
   },
   {
@@ -319,6 +319,66 @@
   }
  ],
  "events": [
+  {
+   "bot": "e5d15dfe",
+   "label": "Sent a reply",
+   "count": 6,
+   "at": "2026-12-17T12:41:43+00:00"
+  },
+  {
+   "bot": "e5d15dfe",
+   "label": "Shared a video",
+   "count": 1,
+   "at": "2026-12-17T12:41:42+00:00"
+  },
+  {
+   "bot": "e5d15dfe",
+   "label": "Received a request",
+   "count": 2,
+   "at": "2026-12-17T12:40:53+00:00"
+  },
+  {
+   "bot": "e5d15dfe",
+   "label": "Sent a reply",
+   "count": 6,
+   "at": "2026-12-17T12:29:43+00:00"
+  },
+  {
+   "bot": "e5d15dfe",
+   "label": "Received a request",
+   "count": 4,
+   "at": "2026-12-17T12:29:37+00:00"
+  },
+  {
+   "bot": "eeac6807",
+   "label": "Sent a reply",
+   "count": 1,
+   "at": "2026-12-17T08:54:45+00:00"
+  },
+  {
+   "bot": "eeac6807",
+   "label": "Sent a reply",
+   "count": 1,
+   "at": "2026-12-17T08:26:44+00:00"
+  },
+  {
+   "bot": "8ec93c56",
+   "label": "Sent a reply",
+   "count": 1,
+   "at": "2026-12-17T08:15:39+00:00"
+  },
+  {
+   "bot": "9c703c96",
+   "label": "Sent a reply",
+   "count": 1,
+   "at": "2026-12-17T05:09:37+00:00"
+  },
+  {
+   "bot": "9c703c96",
+   "label": "Sent a reply",
+   "count": 2,
+   "at": "2026-12-16T22:10:01+00:00"
+  },
   {
    "bot": "e5d15dfe",
    "label": "Sent a reply",
@@ -738,71 +798,11 @@
    "label": "Sent a reply",
    "count": 3,
    "at": "2026-12-14T18:56:54+00:00"
-  },
-  {
-   "bot": "e5d15dfe",
-   "label": "Received a request",
-   "count": 1,
-   "at": "2026-12-14T18:46:51+00:00"
-  },
-  {
-   "bot": "8ec93c56",
-   "label": "Sent a reply",
-   "count": 5,
-   "at": "2026-12-14T18:38:50+00:00"
-  },
-  {
-   "bot": "8ec93c56",
-   "label": "Received a request",
-   "count": 1,
-   "at": "2026-12-14T18:36:50+00:00"
-  },
-  {
-   "bot": "8ec93c56",
-   "label": "Sent a reply",
-   "count": 1,
-   "at": "2026-12-14T18:29:52+00:00"
-  },
-  {
-   "bot": "8ec93c56",
-   "label": "Received a request",
-   "count": 1,
-   "at": "2026-12-14T18:29:42+00:00"
-  },
-  {
-   "bot": "e5d15dfe",
-   "label": "Sent a reply",
-   "count": 17,
-   "at": "2026-12-14T16:48:10+00:00"
-  },
-  {
-   "bot": "e5d15dfe",
-   "label": "Received a request",
-   "count": 8,
-   "at": "2026-12-14T16:46:43+00:00"
-  },
-  {
-   "bot": "e5d15dfe",
-   "label": "Shared a table",
-   "count": 8,
-   "at": "2026-12-14T16:45:56+00:00"
-  },
-  {
-   "bot": "e5d15dfe",
-   "label": "Sent a reply",
-   "count": 1,
-   "at": "2026-12-14T16:29:26+00:00"
-  },
-  {
-   "bot": "e5d15dfe",
-   "label": "Received a request",
-   "count": 1,
-   "at": "2026-12-14T16:29:16+00:00"
   }
  ],
  "totals": {
   "bots": 23,
-  "active_24h": 1,
-  "events_24h": 154
+  "active_24h": 4,
+  "events_24h": 179
  }
 }
