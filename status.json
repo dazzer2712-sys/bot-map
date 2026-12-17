@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-17T00:19:06+00:00",
+ "generated_at": "2026-12-17T09:15:46+00:00",
  "tz": "Europe/London",
  "tz_abbr": "GMT",
  "clusters": [
@@ -167,10 +167,10 @@
    "role": "A Black Friday and holiday sale scout that watches the categories, brands, and items you care…",
    "cluster": "research",
    "last_active": "2026-12-16T08:12:06+00:00",
-   "status": "recent",
+   "status": "idle",
    "counts": {
-    "h24": 1,
-    "d7": 15
+    "h24": 0,
+    "d7": 14
    }
   },
   {
@@ -191,9 +191,9 @@
    "role": "Helping write the book.",
    "cluster": "writing",
    "last_active": "2026-12-16T06:49:40+00:00",
-   "status": "recent",
+   "status": "idle",
    "counts": {
-    "h24": 8,
+    "h24": 0,
     "d7": 8
    }
   },
@@ -206,7 +206,7 @@
    "status": "idle",
    "counts": {
     "h24": 0,
-    "d7": 12
+    "d7": 11
    }
   },
   {
@@ -289,7 +289,7 @@
    "last_active": "2026-12-16T21:22:53+00:00",
    "status": "recent",
    "counts": {
-    "h24": 156,
+    "h24": 154,
     "d7": 535
    }
   },
@@ -802,7 +802,7 @@
  ],
  "totals": {
   "bots": 23,
-  "active_24h": 3,
-  "events_24h": 165
+  "active_24h": 1,
+  "events_24h": 154
  }
 }
