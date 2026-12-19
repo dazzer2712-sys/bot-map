@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-19T06:13:18+00:00",
+ "generated_at": "2026-12-19T09:11:55+00:00",
  "tz": "Europe/London",
  "tz_abbr": "GMT",
  "clusters": [
@@ -169,8 +169,8 @@
    "last_active": "2026-12-18T10:36:11+00:00",
    "status": "recent",
    "counts": {
-    "h24": 4,
-    "d7": 18
+    "h24": 3,
+    "d7": 17
    }
   },
   {
@@ -206,7 +206,7 @@
    "status": "idle",
    "counts": {
     "h24": 0,
-    "d7": 5
+    "d7": 3
    }
   },
   {
@@ -286,11 +286,11 @@
    "name": "Da Boss · Chief of Staff",
    "role": "You's Chief of Staff and first point of contact.",
    "cluster": "other",
-   "last_active": "2026-12-18T20:05:51+00:00",
+   "last_active": "2026-12-19T08:16:06+00:00",
    "status": "recent",
    "counts": {
-    "h24": 85,
-    "d7": 594
+    "h24": 105,
+    "d7": 614
    }
   },
   {
@@ -319,6 +319,30 @@
   }
  ],
  "events": [
+  {
+   "bot": "e5d15dfe",
+   "label": "Sent a reply",
+   "count": 11,
+   "at": "2026-12-19T08:16:06+00:00"
+  },
+  {
+   "bot": "e5d15dfe",
+   "label": "Received a request",
+   "count": 7,
+   "at": "2026-12-19T08:15:55+00:00"
+  },
+  {
+   "bot": "e5d15dfe",
+   "label": "Sent a reply",
+   "count": 1,
+   "at": "2026-12-18T21:31:07+00:00"
+  },
+  {
+   "bot": "e5d15dfe",
+   "label": "Sent a reply",
+   "count": 1,
+   "at": "2026-12-18T20:55:48+00:00"
+  },
   {
    "bot": "e5d15dfe",
    "label": "Sent a reply",
@@ -774,35 +798,11 @@
    "label": "Sent a reply",
    "count": 1,
    "at": "2026-12-17T08:26:44+00:00"
-  },
-  {
-   "bot": "8ec93c56",
-   "label": "Sent a reply",
-   "count": 1,
-   "at": "2026-12-17T08:15:39+00:00"
-  },
-  {
-   "bot": "9c703c96",
-   "label": "Sent a reply",
-   "count": 1,
-   "at": "2026-12-17T05:09:37+00:00"
-  },
-  {
-   "bot": "9c703c96",
-   "label": "Sent a reply",
-   "count": 2,
-   "at": "2026-12-16T22:10:01+00:00"
-  },
-  {
-   "bot": "e5d15dfe",
-   "label": "Sent a reply",
-   "count": 4,
-   "at": "2026-12-16T21:22:53+00:00"
   }
  ],
  "totals": {
   "bots": 23,
   "active_24h": 3,
-  "events_24h": 115
+  "events_24h": 134
  }
 }
