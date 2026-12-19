@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-19T12:14:31+00:00",
+ "generated_at": "2026-12-19T15:17:03+00:00",
  "tz": "Europe/London",
  "tz_abbr": "GMT",
  "clusters": [
@@ -178,11 +178,11 @@
    "name": "Homer",
    "role": "Home Assistant caretaker for your home.",
    "cluster": "home",
-   "last_active": "2026-12-18T20:05:33+00:00",
+   "last_active": "2026-12-19T12:54:30+00:00",
    "status": "recent",
    "counts": {
-    "h24": 14,
-    "d7": 163
+    "h24": 13,
+    "d7": 169
    }
   },
   {
@@ -286,11 +286,11 @@
    "name": "Da Boss · Chief of Staff",
    "role": "You's Chief of Staff and first point of contact.",
    "cluster": "other",
-   "last_active": "2026-12-19T08:16:06+00:00",
+   "last_active": "2026-12-19T12:54:47+00:00",
    "status": "recent",
    "counts": {
-    "h24": 96,
-    "d7": 610
+    "h24": 103,
+    "d7": 634
    }
   },
   {
@@ -319,6 +319,42 @@
   }
  ],
  "events": [
+  {
+   "bot": "e5d15dfe",
+   "label": "Sent a reply",
+   "count": 13,
+   "at": "2026-12-19T12:54:47+00:00"
+  },
+  {
+   "bot": "9c703c96",
+   "label": "Sent a reply",
+   "count": 2,
+   "at": "2026-12-19T12:54:30+00:00"
+  },
+  {
+   "bot": "e5d15dfe",
+   "label": "Received a request",
+   "count": 10,
+   "at": "2026-12-19T12:54:30+00:00"
+  },
+  {
+   "bot": "9c703c96",
+   "label": "Received a request",
+   "count": 2,
+   "at": "2026-12-19T12:48:15+00:00"
+  },
+  {
+   "bot": "e5d15dfe",
+   "label": "Shared an image",
+   "count": 1,
+   "at": "2026-12-19T12:40:32+00:00"
+  },
+  {
+   "bot": "9c703c96",
+   "label": "Sent a reply",
+   "count": 2,
+   "at": "2026-12-19T10:12:00+00:00"
+  },
   {
    "bot": "e5d15dfe",
    "label": "Sent a reply",
@@ -762,47 +798,11 @@
    "label": "Sent a reply",
    "count": 7,
    "at": "2026-12-17T12:48:51+00:00"
-  },
-  {
-   "bot": "e5d15dfe",
-   "label": "Received a request",
-   "count": 3,
-   "at": "2026-12-17T12:48:40+00:00"
-  },
-  {
-   "bot": "e5d15dfe",
-   "label": "Shared a video",
-   "count": 1,
-   "at": "2026-12-17T12:41:42+00:00"
-  },
-  {
-   "bot": "e5d15dfe",
-   "label": "Sent a reply",
-   "count": 6,
-   "at": "2026-12-17T12:29:43+00:00"
-  },
-  {
-   "bot": "e5d15dfe",
-   "label": "Received a request",
-   "count": 4,
-   "at": "2026-12-17T12:29:37+00:00"
-  },
-  {
-   "bot": "eeac6807",
-   "label": "Sent a reply",
-   "count": 1,
-   "at": "2026-12-17T08:54:45+00:00"
-  },
-  {
-   "bot": "eeac6807",
-   "label": "Sent a reply",
-   "count": 1,
-   "at": "2026-12-17T08:26:44+00:00"
   }
  ],
  "totals": {
   "bots": 23,
   "active_24h": 2,
-  "events_24h": 110
+  "events_24h": 116
  }
 }
