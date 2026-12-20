@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-20T12:10:12+00:00",
+ "generated_at": "2026-12-20T15:14:30+00:00",
  "tz": "Europe/London",
  "tz_abbr": "GMT",
  "clusters": [
@@ -179,9 +179,9 @@
    "role": "Home Assistant caretaker for your home.",
    "cluster": "home",
    "last_active": "2026-12-19T12:54:30+00:00",
-   "status": "recent",
+   "status": "idle",
    "counts": {
-    "h24": 4,
+    "h24": 0,
     "d7": 168
    }
   },
@@ -287,9 +287,9 @@
    "role": "You's Chief of Staff and first point of contact.",
    "cluster": "other",
    "last_active": "2026-12-19T12:54:47+00:00",
-   "status": "recent",
+   "status": "idle",
    "counts": {
-    "h24": 24,
+    "h24": 0,
     "d7": 603
    }
   },
@@ -802,7 +802,7 @@
  ],
  "totals": {
   "bots": 23,
-  "active_24h": 2,
-  "events_24h": 28
+  "active_24h": 0,
+  "events_24h": 0
  }
 }
