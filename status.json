@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-20T09:12:34+00:00",
+ "generated_at": "2026-12-20T12:10:12+00:00",
  "tz": "Europe/London",
  "tz_abbr": "GMT",
  "clusters": [
@@ -181,7 +181,7 @@
    "last_active": "2026-12-19T12:54:30+00:00",
    "status": "recent",
    "counts": {
-    "h24": 6,
+    "h24": 4,
     "d7": 168
    }
   },
@@ -803,6 +803,6 @@
  "totals": {
   "bots": 23,
   "active_24h": 2,
-  "events_24h": 30
+  "events_24h": 28
  }
 }
