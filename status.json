@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-21T18:15:09+00:00",
+ "generated_at": "2026-12-21T21:13:56+00:00",
  "tz": "Europe/London",
  "tz_abbr": "GMT",
  "clusters": [
@@ -47,9 +47,9 @@
    "role": "Your memory keeper.",
    "cluster": "helpers",
    "last_active": "2026-12-20T18:36:40+00:00",
-   "status": "recent",
+   "status": "idle",
    "counts": {
-    "h24": 1,
+    "h24": 0,
     "d7": 1
    }
   },
@@ -170,7 +170,7 @@
    "status": "idle",
    "counts": {
     "h24": 0,
-    "d7": 17
+    "d7": 9
    }
   },
   {
@@ -181,8 +181,8 @@
    "last_active": "2026-12-21T17:07:14+00:00",
    "status": "recent",
    "counts": {
-    "h24": 59,
-    "d7": 220
+    "h24": 53,
+    "d7": 166
    }
   },
   {
@@ -289,8 +289,8 @@
    "last_active": "2026-12-21T12:17:01+00:00",
    "status": "recent",
    "counts": {
-    "h24": 44,
-    "d7": 601
+    "h24": 9,
+    "d7": 533
    }
   },
   {
@@ -802,7 +802,7 @@
  ],
  "totals": {
   "bots": 23,
-  "active_24h": 5,
-  "events_24h": 107
+  "active_24h": 4,
+  "events_24h": 65
  }
 }
