@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-21T06:09:47+00:00",
+ "generated_at": "2026-12-21T09:11:29+00:00",
  "tz": "Europe/London",
  "tz_abbr": "GMT",
  "clusters": [
@@ -155,10 +155,10 @@
    "role": "Scout for Low On Fuel Cafe, a biker and family cafe.",
    "cluster": "lof",
    "last_active": "2026-12-14T09:09:48+00:00",
-   "status": "idle",
+   "status": "quiet",
    "counts": {
     "h24": 0,
-    "d7": 1
+    "d7": 0
    }
   },
   {
@@ -170,7 +170,7 @@
    "status": "idle",
    "counts": {
     "h24": 0,
-    "d7": 18
+    "d7": 17
    }
   },
   {
@@ -263,10 +263,10 @@
    "role": "Group chat.",
    "cluster": "lof",
    "last_active": "2026-12-14T09:09:45+00:00",
-   "status": "idle",
+   "status": "quiet",
    "counts": {
     "h24": 0,
-    "d7": 1
+    "d7": 0
    }
   },
   {
