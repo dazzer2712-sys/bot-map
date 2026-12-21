@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-21T09:11:29+00:00",
+ "generated_at": "2026-12-21T12:14:29+00:00",
  "tz": "Europe/London",
  "tz_abbr": "GMT",
  "clusters": [
@@ -154,11 +154,11 @@
    "name": "LOF Scout",
    "role": "Scout for Low On Fuel Cafe, a biker and family cafe.",
    "cluster": "lof",
-   "last_active": "2026-12-14T09:09:48+00:00",
-   "status": "quiet",
+   "last_active": "2026-12-21T09:08:53+00:00",
+   "status": "recent",
    "counts": {
-    "h24": 0,
-    "d7": 0
+    "h24": 1,
+    "d7": 1
    }
   },
   {
@@ -178,11 +178,11 @@
    "name": "Homer",
    "role": "Home Assistant caretaker for your home.",
    "cluster": "home",
-   "last_active": "2026-12-20T23:15:32+00:00",
-   "status": "recent",
+   "last_active": "2026-12-21T12:10:51+00:00",
+   "status": "active",
    "counts": {
-    "h24": 16,
-    "d7": 186
+    "h24": 22,
+    "d7": 192
    }
   },
   {
@@ -262,11 +262,11 @@
    "name": "Low On Fuel",
    "role": "Group chat.",
    "cluster": "lof",
-   "last_active": "2026-12-14T09:09:45+00:00",
-   "status": "quiet",
+   "last_active": "2026-12-21T09:09:26+00:00",
+   "status": "recent",
    "counts": {
-    "h24": 0,
-    "d7": 0
+    "h24": 2,
+    "d7": 2
    }
   },
   {
@@ -286,11 +286,11 @@
    "name": "Da Boss · Chief of Staff",
    "role": "You's Chief of Staff and first point of contact.",
    "cluster": "other",
-   "last_active": "2026-12-20T21:35:40+00:00",
-   "status": "recent",
+   "last_active": "2026-12-21T12:11:38+00:00",
+   "status": "active",
    "counts": {
-    "h24": 42,
-    "d7": 641
+    "h24": 45,
+    "d7": 644
    }
   },
   {
@@ -319,6 +319,60 @@
   }
  ],
  "events": [
+  {
+   "bot": "e5d15dfe",
+   "label": "Sent a reply",
+   "count": 1,
+   "at": "2026-12-21T12:11:38+00:00"
+  },
+  {
+   "bot": "e5d15dfe",
+   "label": "Received a request",
+   "count": 1,
+   "at": "2026-12-21T12:11:29+00:00"
+  },
+  {
+   "bot": "9c703c96",
+   "label": "Sent a reply",
+   "count": 2,
+   "at": "2026-12-21T12:10:51+00:00"
+  },
+  {
+   "bot": "9c703c96",
+   "label": "Received a request",
+   "count": 1,
+   "at": "2026-12-21T12:10:04+00:00"
+  },
+  {
+   "bot": "9c703c96",
+   "label": "Sent a reply",
+   "count": 2,
+   "at": "2026-12-21T11:12:31+00:00"
+  },
+  {
+   "bot": "9c703c96",
+   "label": "Received a request",
+   "count": 1,
+   "at": "2026-12-21T11:09:02+00:00"
+  },
+  {
+   "bot": "e5d15dfe",
+   "label": "Sent a reply",
+   "count": 1,
+   "at": "2026-12-21T09:14:52+00:00"
+  },
+  {
+   "bot": "dcdc37da",
+   "label": "Sent a reply",
+   "count": 2,
+   "at": "2026-12-21T09:09:26+00:00"
+  },
+  {
+   "bot": "6bad0ddb",
+   "label": "Sent a reply",
+   "count": 1,
+   "at": "2026-12-21T09:08:53+00:00"
+  },
   {
    "bot": "9c703c96",
    "label": "Sent a reply",
@@ -744,65 +798,11 @@
    "label": "Received a request",
    "count": 1,
    "at": "2026-12-18T13:17:44+00:00"
-  },
-  {
-   "bot": "9c703c96",
-   "label": "Sent a reply",
-   "count": 1,
-   "at": "2026-12-18T12:00:40+00:00"
-  },
-  {
-   "bot": "9c703c96",
-   "label": "Sent a reply",
-   "count": 1,
-   "at": "2026-12-18T11:59:21+00:00"
-  },
-  {
-   "bot": "9c703c96",
-   "label": "Received a request",
-   "count": 1,
-   "at": "2026-12-18T11:59:07+00:00"
-  },
-  {
-   "bot": "9c703c96",
-   "label": "Sent a reply",
-   "count": 6,
-   "at": "2026-12-18T10:55:23+00:00"
-  },
-  {
-   "bot": "9c703c96",
-   "label": "Received a request",
-   "count": 3,
-   "at": "2026-12-18T10:53:37+00:00"
-  },
-  {
-   "bot": "e5d15dfe",
-   "label": "Sent a reply",
-   "count": 5,
-   "at": "2026-12-18T10:45:25+00:00"
-  },
-  {
-   "bot": "e5d15dfe",
-   "label": "Received a request",
-   "count": 3,
-   "at": "2026-12-18T10:45:04+00:00"
-  },
-  {
-   "bot": "8ec93c56",
-   "label": "Sent a reply",
-   "count": 2,
-   "at": "2026-12-18T10:36:11+00:00"
-  },
-  {
-   "bot": "e5d15dfe",
-   "label": "Shared an image",
-   "count": 1,
-   "at": "2026-12-18T10:36:00+00:00"
   }
  ],
  "totals": {
   "bots": 23,
-  "active_24h": 4,
-  "events_24h": 60
+  "active_24h": 6,
+  "events_24h": 72
  }
 }
