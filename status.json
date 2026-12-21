@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-21T00:14:46+00:00",
+ "generated_at": "2026-12-21T06:09:47+00:00",
  "tz": "Europe/London",
  "tz_abbr": "GMT",
  "clusters": [
@@ -178,11 +178,11 @@
    "name": "Homer",
    "role": "Home Assistant caretaker for your home.",
    "cluster": "home",
-   "last_active": "2026-12-20T23:03:31+00:00",
+   "last_active": "2026-12-20T23:15:32+00:00",
    "status": "recent",
    "counts": {
-    "h24": 14,
-    "d7": 184
+    "h24": 16,
+    "d7": 186
    }
   },
   {
@@ -322,8 +322,8 @@
   {
    "bot": "9c703c96",
    "label": "Sent a reply",
-   "count": 1,
-   "at": "2026-12-20T23:03:31+00:00"
+   "count": 3,
+   "at": "2026-12-20T23:15:32+00:00"
   },
   {
    "bot": "9c703c96",
@@ -803,6 +803,6 @@
  "totals": {
   "bots": 23,
   "active_24h": 4,
-  "events_24h": 58
+  "events_24h": 60
  }
 }
