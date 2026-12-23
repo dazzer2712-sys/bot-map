@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-23T12:18:59+00:00",
+ "generated_at": "2026-12-23T15:17:30+00:00",
  "tz": "Europe/London",
  "tz_abbr": "GMT",
  "clusters": [
@@ -178,11 +178,11 @@
    "name": "Homer",
    "role": "Home Assistant caretaker for your home.",
    "cluster": "home",
-   "last_active": "2026-12-23T12:07:05+00:00",
-   "status": "active",
+   "last_active": "2026-12-23T13:31:03+00:00",
+   "status": "recent",
    "counts": {
-    "h24": 54,
-    "d7": 218
+    "h24": 118,
+    "d7": 282
    }
   },
   {
@@ -322,14 +322,44 @@
   {
    "bot": "9c703c96",
    "label": "Sent a reply",
-   "count": 2,
-   "at": "2026-12-23T12:07:05+00:00"
+   "count": 1,
+   "at": "2026-12-23T13:31:03+00:00"
+  },
+  {
+   "bot": "9c703c96",
+   "label": "Sent a reply",
+   "count": 9,
+   "at": "2026-12-23T13:25:25+00:00"
   },
   {
    "bot": "9c703c96",
    "label": "Received a request",
-   "count": 1,
-   "at": "2026-12-23T12:03:53+00:00"
+   "count": 3,
+   "at": "2026-12-23T13:07:27+00:00"
+  },
+  {
+   "bot": "9c703c96",
+   "label": "Sent a reply",
+   "count": 31,
+   "at": "2026-12-23T12:59:16+00:00"
+  },
+  {
+   "bot": "9c703c96",
+   "label": "Received a request",
+   "count": 17,
+   "at": "2026-12-23T12:59:08+00:00"
+  },
+  {
+   "bot": "9c703c96",
+   "label": "Sent a reply",
+   "count": 4,
+   "at": "2026-12-23T12:21:38+00:00"
+  },
+  {
+   "bot": "9c703c96",
+   "label": "Received a request",
+   "count": 2,
+   "at": "2026-12-23T12:18:55+00:00"
   },
   {
    "bot": "9c703c96",
@@ -768,41 +798,11 @@
    "label": "Sent a reply",
    "count": 13,
    "at": "2026-12-19T12:54:47+00:00"
-  },
-  {
-   "bot": "9c703c96",
-   "label": "Sent a reply",
-   "count": 2,
-   "at": "2026-12-19T12:54:30+00:00"
-  },
-  {
-   "bot": "e5d15dfe",
-   "label": "Received a request",
-   "count": 10,
-   "at": "2026-12-19T12:54:30+00:00"
-  },
-  {
-   "bot": "9c703c96",
-   "label": "Received a request",
-   "count": 2,
-   "at": "2026-12-19T12:48:15+00:00"
-  },
-  {
-   "bot": "e5d15dfe",
-   "label": "Shared an image",
-   "count": 1,
-   "at": "2026-12-19T12:40:32+00:00"
-  },
-  {
-   "bot": "9c703c96",
-   "label": "Sent a reply",
-   "count": 2,
-   "at": "2026-12-19T10:12:00+00:00"
   }
  ],
  "totals": {
   "bots": 23,
   "active_24h": 2,
-  "events_24h": 65
+  "events_24h": 129
  }
 }
