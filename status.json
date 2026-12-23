@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-23T18:11:06+00:00",
+ "generated_at": "2026-12-23T21:10:22+00:00",
  "tz": "Europe/London",
  "tz_abbr": "GMT",
  "clusters": [
@@ -286,11 +286,11 @@
    "name": "Da Boss · Chief of Staff",
    "role": "You's Chief of Staff and first point of contact.",
    "cluster": "other",
-   "last_active": "2026-12-22T21:22:25+00:00",
+   "last_active": "2026-12-23T20:00:50+00:00",
    "status": "recent",
    "counts": {
-    "h24": 2,
-    "d7": 385
+    "h24": 43,
+    "d7": 331
    }
   },
   {
@@ -319,6 +319,54 @@
   }
  ],
  "events": [
+  {
+   "bot": "e5d15dfe",
+   "label": "Sent a reply",
+   "count": 4,
+   "at": "2026-12-23T20:00:50+00:00"
+  },
+  {
+   "bot": "e5d15dfe",
+   "label": "Received a request",
+   "count": 1,
+   "at": "2026-12-23T20:00:34+00:00"
+  },
+  {
+   "bot": "e5d15dfe",
+   "label": "Received a request",
+   "count": 12,
+   "at": "2026-12-23T19:59:58+00:00"
+  },
+  {
+   "bot": "e5d15dfe",
+   "label": "Sent a reply",
+   "count": 18,
+   "at": "2026-12-23T19:58:27+00:00"
+  },
+  {
+   "bot": "e5d15dfe",
+   "label": "Shared an image",
+   "count": 3,
+   "at": "2026-12-23T19:52:43+00:00"
+  },
+  {
+   "bot": "e5d15dfe",
+   "label": "Sent a reply",
+   "count": 2,
+   "at": "2026-12-23T15:43:10+00:00"
+  },
+  {
+   "bot": "e5d15dfe",
+   "label": "Received a request",
+   "count": 1,
+   "at": "2026-12-23T15:42:24+00:00"
+  },
+  {
+   "bot": "e5d15dfe",
+   "label": "Shared an image",
+   "count": 1,
+   "at": "2026-12-23T15:42:24+00:00"
+  },
   {
    "bot": "9c703c96",
    "label": "Sent a reply",
@@ -750,59 +798,11 @@
    "label": "Received a request",
    "count": 1,
    "at": "2026-12-20T15:31:01+00:00"
-  },
-  {
-   "bot": "e5d15dfe",
-   "label": "Sent a reply",
-   "count": 13,
-   "at": "2026-12-19T18:12:05+00:00"
-  },
-  {
-   "bot": "e5d15dfe",
-   "label": "Received a request",
-   "count": 9,
-   "at": "2026-12-19T18:11:55+00:00"
-  },
-  {
-   "bot": "9c703c96",
-   "label": "Sent a reply",
-   "count": 1,
-   "at": "2026-12-19T18:07:48+00:00"
-  },
-  {
-   "bot": "8ec93c56",
-   "label": "Sent a reply",
-   "count": 1,
-   "at": "2026-12-19T18:07:30+00:00"
-  },
-  {
-   "bot": "9c703c96",
-   "label": "Received a request",
-   "count": 1,
-   "at": "2026-12-19T18:07:10+00:00"
-  },
-  {
-   "bot": "8ec93c56",
-   "label": "Received a request",
-   "count": 1,
-   "at": "2026-12-19T18:07:10+00:00"
-  },
-  {
-   "bot": "e5d15dfe",
-   "label": "Received a request",
-   "count": 1,
-   "at": "2026-12-19T17:59:48+00:00"
-  },
-  {
-   "bot": "e5d15dfe",
-   "label": "Sent a reply",
-   "count": 13,
-   "at": "2026-12-19T12:54:47+00:00"
   }
  ],
  "totals": {
   "bots": 23,
   "active_24h": 2,
-  "events_24h": 114
+  "events_24h": 155
  }
 }
