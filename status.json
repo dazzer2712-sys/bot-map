@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-23T15:17:30+00:00",
+ "generated_at": "2026-12-23T18:11:06+00:00",
  "tz": "Europe/London",
  "tz_abbr": "GMT",
  "clusters": [
@@ -181,7 +181,7 @@
    "last_active": "2026-12-23T13:31:03+00:00",
    "status": "recent",
    "counts": {
-    "h24": 118,
+    "h24": 112,
     "d7": 282
    }
   },
@@ -289,8 +289,8 @@
    "last_active": "2026-12-22T21:22:25+00:00",
    "status": "recent",
    "counts": {
-    "h24": 11,
-    "d7": 442
+    "h24": 2,
+    "d7": 385
    }
   },
   {
@@ -803,6 +803,6 @@
  "totals": {
   "bots": 23,
   "active_24h": 2,
-  "events_24h": 129
+  "events_24h": 114
  }
 }
