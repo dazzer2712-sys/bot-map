@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-22T21:13:44+00:00",
+ "generated_at": "2026-12-23T00:12:44+00:00",
  "tz": "Europe/London",
  "tz_abbr": "GMT",
  "clusters": [
@@ -178,11 +178,11 @@
    "name": "Homer",
    "role": "Home Assistant caretaker for your home.",
    "cluster": "home",
-   "last_active": "2026-12-22T17:09:25+00:00",
+   "last_active": "2026-12-22T22:22:58+00:00",
    "status": "recent",
    "counts": {
-    "h24": 10,
-    "d7": 171
+    "h24": 22,
+    "d7": 184
    }
   },
   {
@@ -286,11 +286,11 @@
    "name": "Da Boss · Chief of Staff",
    "role": "You's Chief of Staff and first point of contact.",
    "cluster": "other",
-   "last_active": "2026-12-22T20:49:36+00:00",
-   "status": "active",
+   "last_active": "2026-12-22T21:22:25+00:00",
+   "status": "recent",
    "counts": {
     "h24": 11,
-    "d7": 443
+    "d7": 444
    }
   },
   {
@@ -319,6 +319,30 @@
   }
  ],
  "events": [
+  {
+   "bot": "9c703c96",
+   "label": "Sent a reply",
+   "count": 8,
+   "at": "2026-12-22T22:22:58+00:00"
+  },
+  {
+   "bot": "9c703c96",
+   "label": "Received a request",
+   "count": 4,
+   "at": "2026-12-22T22:22:36+00:00"
+  },
+  {
+   "bot": "9c703c96",
+   "label": "Sent a reply",
+   "count": 2,
+   "at": "2026-12-22T21:25:22+00:00"
+  },
+  {
+   "bot": "e5d15dfe",
+   "label": "Sent a reply",
+   "count": 1,
+   "at": "2026-12-22T21:22:25+00:00"
+  },
   {
    "bot": "e5d15dfe",
    "label": "Sent a reply",
@@ -774,35 +798,11 @@
    "label": "Sent a reply",
    "count": 10,
    "at": "2026-12-18T19:59:37+00:00"
-  },
-  {
-   "bot": "e5d15dfe",
-   "label": "Received a request",
-   "count": 7,
-   "at": "2026-12-18T19:59:30+00:00"
-  },
-  {
-   "bot": "9c703c96",
-   "label": "Received a request",
-   "count": 2,
-   "at": "2026-12-18T19:59:01+00:00"
-  },
-  {
-   "bot": "9c703c96",
-   "label": "Sent a reply",
-   "count": 1,
-   "at": "2026-12-18T19:51:00+00:00"
-  },
-  {
-   "bot": "e5d15dfe",
-   "label": "Sent a reply",
-   "count": 5,
-   "at": "2026-12-18T19:22:18+00:00"
   }
  ],
  "totals": {
   "bots": 23,
   "active_24h": 2,
-  "events_24h": 21
+  "events_24h": 33
  }
 }
