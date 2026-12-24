@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-24T06:16:16+00:00",
+ "generated_at": "2026-12-24T09:14:09+00:00",
  "tz": "Europe/London",
  "tz_abbr": "GMT",
  "clusters": [
@@ -170,7 +170,7 @@
    "status": "idle",
    "counts": {
     "h24": 0,
-    "d7": 7
+    "d7": 6
    }
   },
   {
@@ -191,10 +191,10 @@
    "role": "Helping write the book.",
    "cluster": "writing",
    "last_active": "2026-12-17T08:54:45+00:00",
-   "status": "idle",
+   "status": "quiet",
    "counts": {
     "h24": 0,
-    "d7": 2
+    "d7": 0
    }
   },
   {
