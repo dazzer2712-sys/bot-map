@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-24T18:13:27+00:00",
+ "generated_at": "2026-12-24T21:10:01+00:00",
  "tz": "Europe/London",
  "tz_abbr": "GMT",
  "clusters": [
@@ -182,7 +182,7 @@
    "status": "recent",
    "counts": {
     "h24": 1,
-    "d7": 259
+    "d7": 223
    }
   },
   {
@@ -286,11 +286,11 @@
    "name": "Da Boss · Chief of Staff",
    "role": "You's Chief of Staff and first point of contact.",
    "cluster": "other",
-   "last_active": "2026-12-24T14:43:17+00:00",
-   "status": "recent",
+   "last_active": "2026-12-24T21:01:33+00:00",
+   "status": "active",
    "counts": {
-    "h24": 56,
-    "d7": 316
+    "h24": 21,
+    "d7": 277
    }
   },
   {
@@ -319,6 +319,24 @@
   }
  ],
  "events": [
+  {
+   "bot": "e5d15dfe",
+   "label": "Sent a reply",
+   "count": 2,
+   "at": "2026-12-24T21:01:33+00:00"
+  },
+  {
+   "bot": "e5d15dfe",
+   "label": "Received a request",
+   "count": 1,
+   "at": "2026-12-24T21:01:19+00:00"
+  },
+  {
+   "bot": "e5d15dfe",
+   "label": "Sent a reply",
+   "count": 1,
+   "at": "2026-12-24T20:53:37+00:00"
+  },
   {
    "bot": "e5d15dfe",
    "label": "Sent a reply",
@@ -780,29 +798,11 @@
    "label": "Sent a reply",
    "count": 13,
    "at": "2026-12-20T20:29:08+00:00"
-  },
-  {
-   "bot": "e5d15dfe",
-   "label": "Received a request",
-   "count": 4,
-   "at": "2026-12-20T20:11:21+00:00"
-  },
-  {
-   "bot": "e5d15dfe",
-   "label": "Sent a reply",
-   "count": 5,
-   "at": "2026-12-20T19:58:06+00:00"
-  },
-  {
-   "bot": "e5d15dfe",
-   "label": "Received a request",
-   "count": 2,
-   "at": "2026-12-20T19:57:29+00:00"
   }
  ],
  "totals": {
   "bots": 23,
   "active_24h": 2,
-  "events_24h": 57
+  "events_24h": 22
  }
 }
