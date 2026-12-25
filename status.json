@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-24T21:10:01+00:00",
+ "generated_at": "2026-12-25T00:15:46+00:00",
  "tz": "Europe/London",
  "tz_abbr": "GMT",
  "clusters": [
@@ -178,11 +178,11 @@
    "name": "Homer",
    "role": "Home Assistant caretaker for your home.",
    "cluster": "home",
-   "last_active": "2026-12-24T09:26:16+00:00",
+   "last_active": "2026-12-24T21:23:10+00:00",
    "status": "recent",
    "counts": {
-    "h24": 1,
-    "d7": 223
+    "h24": 2,
+    "d7": 222
    }
   },
   {
@@ -286,10 +286,10 @@
    "name": "Da Boss · Chief of Staff",
    "role": "You's Chief of Staff and first point of contact.",
    "cluster": "other",
-   "last_active": "2026-12-24T21:01:33+00:00",
-   "status": "active",
+   "last_active": "2026-12-24T21:23:43+00:00",
+   "status": "recent",
    "counts": {
-    "h24": 21,
+    "h24": 14,
     "d7": 277
    }
   },
@@ -322,8 +322,14 @@
   {
    "bot": "e5d15dfe",
    "label": "Sent a reply",
-   "count": 2,
-   "at": "2026-12-24T21:01:33+00:00"
+   "count": 3,
+   "at": "2026-12-24T21:23:43+00:00"
+  },
+  {
+   "bot": "9c703c96",
+   "label": "Sent a reply",
+   "count": 1,
+   "at": "2026-12-24T21:23:10+00:00"
   },
   {
    "bot": "e5d15dfe",
@@ -792,17 +798,11 @@
    "label": "Shared a video",
    "count": 1,
    "at": "2026-12-20T20:46:37+00:00"
-  },
-  {
-   "bot": "e5d15dfe",
-   "label": "Sent a reply",
-   "count": 13,
-   "at": "2026-12-20T20:29:08+00:00"
   }
  ],
  "totals": {
   "bots": 23,
   "active_24h": 2,
-  "events_24h": 22
+  "events_24h": 16
  }
 }
