@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-26T15:10:14+00:00",
+ "generated_at": "2026-12-26T18:17:52+00:00",
  "tz": "Europe/London",
  "tz_abbr": "GMT",
  "clusters": [
@@ -167,10 +167,10 @@
    "role": "A Black Friday and holiday sale scout that watches the categories, brands, and items you care…",
    "cluster": "research",
    "last_active": "2026-12-19T18:07:30+00:00",
-   "status": "idle",
+   "status": "quiet",
    "counts": {
     "h24": 0,
-    "d7": 2
+    "d7": 0
    }
   },
   {
@@ -182,7 +182,7 @@
    "status": "idle",
    "counts": {
     "h24": 0,
-    "d7": 189
+    "d7": 187
    }
   },
   {
@@ -290,7 +290,7 @@
    "status": "idle",
    "counts": {
     "h24": 0,
-    "d7": 148
+    "d7": 125
    }
   },
   {
