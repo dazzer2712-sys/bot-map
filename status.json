@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generated_at": "2026-12-28T18:17:59+00:00",
+ "generated_at": "2026-12-28T21:18:59+00:00",
  "tz": "Europe/London",
  "tz_abbr": "GMT",
  "clusters": [
@@ -47,9 +47,9 @@
    "role": "Your memory keeper.",
    "cluster": "helpers",
    "last_active": "2026-12-27T18:34:59+00:00",
-   "status": "recent",
+   "status": "idle",
    "counts": {
-    "h24": 1,
+    "h24": 0,
     "d7": 1
    }
   },
@@ -287,10 +287,10 @@
    "role": "You's Chief of Staff and first point of contact.",
    "cluster": "other",
    "last_active": "2026-12-28T18:04:14+00:00",
-   "status": "active",
+   "status": "recent",
    "counts": {
     "h24": 77,
-    "d7": 161
+    "d7": 160
    }
   },
   {
@@ -802,7 +802,7 @@
  ],
  "totals": {
   "bots": 23,
-  "active_24h": 6,
-  "events_24h": 141
+  "active_24h": 5,
+  "events_24h": 140
  }
 }
